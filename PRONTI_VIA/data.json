@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-11-30T11:55:00+01:00",
+  "aggiornato": "2026-11-30T16:45:00+01:00",
   "fonte": "Fonti: Det. G13392 del 02/10/2026 (BURL n. 81 suppl. 1 del 08/10/2026, Allegati A e B); comunicazione di concessione Lazio Innova (prot. LISPA 0036564 del 14/10/2026); piano costi approvato GeCoWEB Plus (dettaglio del 22/10/2026); formulario presentato (proposta progettuale) e bozza del contratto di aggregazione allegata alla domanda; corrispondenza di partenariato (email Outlook dal 15/07/2025 al 26/10/2026).",
   "progetto": {
     "acronimo": "PRONTI VIA",
@@ -582,6 +582,12 @@
       "titolo": "Agenda della riunione di coordinamento del 30/11",
       "sintesi": "Il capofila ha trasmesso l'agenda della riunione di coordinamento di lunedì 30/11/2026: stato degli adempimenti verso Lazio Innova (Atto di Impegno, anticipo entro 06/01/2027 e polizza fideiussoria), validazione del Piano di gestione D1.1 e della governance, cronoprogramma e baseline dei deliverable, preparazione della rendicontazione (timesheet Modello 11, SAL), risorse e accordo sulla proprietà intellettuale, avvio operativo dei WP1–WP6 e action list.",
       "nota_interna": "Email di A. Talamanca del 27/11 alle 18:03 a progetti@, c.abatecola, V. Bruni, D. Vitulano (cc team RO Technology); allegato Agenda_riunione_coordinamento_2026-11-30_v1.0.pdf. Per NOREMA in agenda: WP3 (avvio T3.1 annotazione/dataset, prerequisiti D3.2 M12 e D3.1 M16), WP6 (Piano di comunicazione M12), ambienti cloud NOREMA, assegnazione ore residuali WP5/WP6, bozza accordo IP. L'agenda riporta anticipo 40% € 151.109,38 e polizza 110% € 166.220,31: da verificare con il piano costi approvato."
+    },
+    {
+      "data": "2026-11-30",
+      "titolo": "Fattura dello Studio Floridi per la stipula dell'ATS trasmessa al capofila",
+      "sintesi": "È stata trasmessa al capofila RO Technology la fattura dello Studio Floridi relativa alla stipula dell'ATS del 23/11/2026. Le spese notarili sono ripartite tra le Parti secondo l'art. 18 dell'ATS.",
+      "nota_interna": "Email da step@norema.eu (L. Ciampi) del 30/11 alle 15:41 a RO Technology (R. Di Francesco, S. Cornacchia, amministrazione, A. Talamanca, G. Rossi), «come d'accordo». L'allegato si chiama «prog. fatt. RO TECHNOLOGY S.R.L.pdf» (stesso nome del progetto di fattura del 13/11): verificare se si tratta della fattura definitiva. Importo non riportato."
     }
   ],
   "riunioni": [
