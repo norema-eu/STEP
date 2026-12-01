@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-01T09:45:00+01:00",
+  "aggiornato": "2026-12-01T11:45:00+01:00",
   "fonte": "Fonti: comunicazione di concessione Lazio Innova (prot. LISPA 0033570 del 24/09/2026), Det. G12471 del 15/09/2026 (BURL n. 75 del 17/09/2026, Allegati A e B), formulario/proposta progettuale definitiva (18/07/2025), piano costi approvato da GeCoWEB Plus (estrazione 22/10/2026), corrispondenza di partenariato e PEC (luglio 2025 – ottobre 2026).",
   "progetto": {
     "acronimo": "HS – HumanSeal",
@@ -456,7 +456,7 @@
       "livello": "alta",
       "stato": "aperta",
       "interna": true,
-      "nota_interna": "Email di C. Pezzotta a Claudia del 10/11 (12:03): chiede parere su Gasperoni e come impostare la richiesta di variazione; disponibile a sentirsi per telefono. Da verificare anche le ore per persona nella pagina partner. 25/11 17:07: S. Gasperoni (Olympos Hub) scrive a Claudia che venerdì 27/11 incontrerà il consulente del lavoro per valutare un'assunzione dedicata al progetto (persona diversa da T. Hayek) e chiede se parte dei costi possa essere imputata alla voce B.2 (brevetti/licenze, know-how, ricerca contrattuale), eventualmente in combinazione con l'assunzione, e se la voce B.3 possa coprire l'affitto di uno spazio per la validazione in contesti reali. Risposta da dare."
+      "nota_interna": "Email di C. Pezzotta a Claudia del 10/11 (12:03): chiede parere su Gasperoni e come impostare la richiesta di variazione; disponibile a sentirsi per telefono. Da verificare anche le ore per persona nella pagina partner. 25/11 17:07: S. Gasperoni (Olympos Hub) scrive a Claudia che venerdì 27/11 incontrerà il consulente del lavoro per valutare un'assunzione dedicata al progetto (persona diversa da T. Hayek) e chiede se parte dei costi possa essere imputata alla voce B.2 (brevetti/licenze, know-how, ricerca contrattuale), eventualmente in combinazione con l'assunzione, e se la voce B.3 possa coprire l'affitto di uno spazio per la validazione in contesti reali. Risposta da dare. 01/12 11:08: S. Gasperoni (Olympos Hub) scrive a Claudia (cc L. Ciampi, C. Pezzotta) che, sentito il consulente del lavoro, la strada dell'assunzione appare difficile anche per la copertura di cassa, e chiede un incontro di confronto, anche da remoto (non disponibile la mattina del 02/12). Data da proporre."
     },
     {
       "data": "2026-10-28",
@@ -695,6 +695,13 @@
       "titolo": "Pagamento della fattura notarile dell'ATS: richiesta di indicazioni del capofila",
       "sintesi": "Il capofila DEV4U chiede se procedere al pagamento sulla base del progetto di fattura dello Studio Floridi o attendere la fattura elettronica, e quale causale indicare nel bonifico.",
       "nota_interna": "Email di M. Patitucci (DEV4U) del 01/12 alle 09:39 a step@, progetti@, c.mirabella, c.abatecola (cc D. Berardi), oggetto «[STEP LAZIO]: pagamento del Notaio per l'ATS», allegato «prog. fatt. DEV4U S.R.L.S..pdf» e uno screenshot. Risposta da dare. Per la tracciabilità la causale del bonifico dovrebbe riportare il CUP F89J26001110007 (prassi FESR; verificare le indicazioni dell'Avviso). Per PRONTI VIA la fattura definitiva dello Studio è stata girata a RO Technology il 30/11.",
+      "interna": true
+    },
+    {
+      "data": "2026-12-01",
+      "titolo": "Olympos Hub chiede un incontro sul personale di progetto",
+      "sintesi": "Olympos Hub chiede un incontro di confronto, anche da remoto, sull'impostazione del personale per HS – HumanSeal: dopo il confronto con il consulente del lavoro l'ipotesi di assunzione risulta difficile da percorrere.",
+      "nota_interna": "Email di S. Gasperoni a c.abatecola del 01/12 alle 11:08, oggetto «Incontro», cc L. Ciampi e C. Pezzotta. Indisponibile il 02/12 mattina. Data da proporre.",
       "interna": true
     }
   ],
