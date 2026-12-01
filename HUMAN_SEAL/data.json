@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-01T11:45:00+01:00",
+  "aggiornato": "2026-12-01T14:45:00+01:00",
   "fonte": "Fonti: comunicazione di concessione Lazio Innova (prot. LISPA 0033570 del 24/09/2026), Det. G12471 del 15/09/2026 (BURL n. 75 del 17/09/2026, Allegati A e B), formulario/proposta progettuale definitiva (18/07/2025), piano costi approvato da GeCoWEB Plus (estrazione 22/10/2026), corrispondenza di partenariato e PEC (luglio 2025 – ottobre 2026).",
   "progetto": {
     "acronimo": "HS – HumanSeal",
@@ -694,8 +694,14 @@
       "data": "2026-12-01",
       "titolo": "Pagamento della fattura notarile dell'ATS: richiesta di indicazioni del capofila",
       "sintesi": "Il capofila DEV4U chiede se procedere al pagamento sulla base del progetto di fattura dello Studio Floridi o attendere la fattura elettronica, e quale causale indicare nel bonifico.",
-      "nota_interna": "Email di M. Patitucci (DEV4U) del 01/12 alle 09:39 a step@, progetti@, c.mirabella, c.abatecola (cc D. Berardi), oggetto «[STEP LAZIO]: pagamento del Notaio per l'ATS», allegato «prog. fatt. DEV4U S.R.L.S..pdf» e uno screenshot. Risposta da dare. Per la tracciabilità la causale del bonifico dovrebbe riportare il CUP F89J26001110007 (prassi FESR; verificare le indicazioni dell'Avviso). Per PRONTI VIA la fattura definitiva dello Studio è stata girata a RO Technology il 30/11.",
+      "nota_interna": "Email di M. Patitucci (DEV4U) del 01/12 alle 09:39 a step@, progetti@, c.mirabella, c.abatecola (cc D. Berardi), oggetto «[STEP LAZIO]: pagamento del Notaio per l'ATS», allegato «prog. fatt. DEV4U S.R.L.S..pdf» e uno screenshot. Risposta data il 01/12 alle 14:24 (vedi voce successiva). Per la tracciabilità la causale del bonifico dovrebbe riportare il CUP F89J26001110007 (prassi FESR; verificare le indicazioni dell'Avviso). Per PRONTI VIA la fattura definitiva dello Studio è stata girata a RO Technology il 30/11.",
       "interna": true
+    },
+    {
+      "data": "2026-12-01",
+      "titolo": "Pagamento della fattura notarile dell'ATS: indicazioni al capofila",
+      "sintesi": "Il capofila DEV4U può procedere al pagamento sulla base del progetto di fattura dello Studio Floridi, con causale «ATS del 23/11/2026 - Progetto Human Seal». La fattura elettronica sarà emessa successivamente dallo studio.",
+      "nota_interna": "Risposta di L. Ciampi da step@norema.eu a M. Patitucci del 01/12 alle 14:24. La causale indicata non riporta il CUP F89J26001110007: valutare se integrarla per la tracciabilità (prassi FESR)."
     },
     {
       "data": "2026-12-01",
