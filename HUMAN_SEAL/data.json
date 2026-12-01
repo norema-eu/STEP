@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-01T14:45:00+01:00",
+  "aggiornato": "2026-12-01T15:45:00+01:00",
   "fonte": "Fonti: comunicazione di concessione Lazio Innova (prot. LISPA 0033570 del 24/09/2026), Det. G12471 del 15/09/2026 (BURL n. 75 del 17/09/2026, Allegati A e B), formulario/proposta progettuale definitiva (18/07/2025), piano costi approvato da GeCoWEB Plus (estrazione 22/10/2026), corrispondenza di partenariato e PEC (luglio 2025 – ottobre 2026).",
   "progetto": {
     "acronimo": "HS – HumanSeal",
@@ -700,14 +700,14 @@
     {
       "data": "2026-12-01",
       "titolo": "Pagamento della fattura notarile dell'ATS: indicazioni al capofila",
-      "sintesi": "Il capofila DEV4U può procedere al pagamento sulla base del progetto di fattura dello Studio Floridi, con causale «ATS del 23/11/2026 - Progetto Human Seal». La fattura elettronica sarà emessa successivamente dallo studio.",
-      "nota_interna": "Risposta di L. Ciampi da step@norema.eu a M. Patitucci del 01/12 alle 14:24. La causale indicata non riporta il CUP F89J26001110007: valutare se integrarla per la tracciabilità (prassi FESR)."
+      "sintesi": "Il capofila DEV4U può procedere al pagamento sulla base del progetto di fattura dello Studio Floridi, con causale «ATS del 23/11/2026 - Progetto Human Seal». La fattura elettronica sarà emessa successivamente dallo studio. La spesa notarile per la costituzione dell'ATS non rientra tra le spese ammissibili del progetto.",
+      "nota_interna": "Risposta di L. Ciampi da step@norema.eu a M. Patitucci del 01/12 alle 14:24. Alle 14:46 M. Patitucci chiede perché la causale non riporta il CUP F89J26001110007; risposta da step@ alle 15:02: la spesa non è tra le spese ammissibili (quindi non va rendicontata né tracciata col CUP); M. Patitucci prende atto alle 15:24. Nota: in Bozze di step@ c'è una mail (15:15, senza destinatari) per il notaio Floridi con le distinte dei capofila e i dati di fatturazione dei tre capofila (DEV4U incompleto)."
     },
     {
       "data": "2026-12-01",
       "titolo": "Olympos Hub chiede un incontro sul personale di progetto",
       "sintesi": "Olympos Hub chiede un incontro di confronto, anche da remoto, sull'impostazione del personale per HS – HumanSeal: dopo il confronto con il consulente del lavoro l'ipotesi di assunzione risulta difficile da percorrere.",
-      "nota_interna": "Email di S. Gasperoni a c.abatecola del 01/12 alle 11:08, oggetto «Incontro», cc L. Ciampi e C. Pezzotta. Indisponibile il 02/12 mattina. Data da proporre.",
+      "nota_interna": "Email di S. Gasperoni a c.abatecola del 01/12 alle 11:08, oggetto «Incontro», cc L. Ciampi e C. Pezzotta. Indisponibile il 02/12 mattina. Data da proporre. 01/12 15:11: L. Ciampi ha proposto a S. Gasperoni un incontro in sede NOREMA martedì 15/12 alle 10:00 o alle 12:00; in attesa di scelta dell'orario.",
       "interna": true
     }
   ],
