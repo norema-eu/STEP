@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-01T15:45:00+01:00",
+  "aggiornato": "2026-12-01T16:45:00+01:00",
   "fonte": "Fonti: comunicazione di concessione Lazio Innova (prot. LISPA 0033570 del 24/09/2026), Det. G12471 del 15/09/2026 (BURL n. 75 del 17/09/2026, Allegati A e B), formulario/proposta progettuale definitiva (18/07/2025), piano costi approvato da GeCoWEB Plus (estrazione 22/10/2026), corrispondenza di partenariato e PEC (luglio 2025 – ottobre 2026).",
   "progetto": {
     "acronimo": "HS – HumanSeal",
@@ -705,9 +705,15 @@
     },
     {
       "data": "2026-12-01",
+      "titolo": "Pagamento allo Studio Floridi per la stipula dell'ATS",
+      "sintesi": "Il capofila DEV4U ha effettuato il 01/12/2026 il bonifico allo Studio Floridi per la stipula dell'ATS del 23/11/2026, sulla base del progetto di fattura del 12/11/2026, e ha trasmesso la ricevuta allo studio chiedendo conferma di ricezione. Resta da ricevere la fattura elettronica.",
+      "nota_interna": "Email di M. Patitucci (DEV4U) al notaio G. Floridi (gfloridi@notariato.it) del 01/12 alle 16:01, cc step@, con ricevuta PDF del bonifico. Alle 16:19 step@ l'ha inoltrata internamente. Alle 16:41 in Bozze di step@ c'è una risposta a M. Patitucci (non ancora inviata): «Scriviamo noi all'amministrazione e non al notaio per chiedere la fattura elettronica». Resta in Bozze anche la mail delle 15:15 al notaio con le distinte dei capofila e i dati di fatturazione. Dopo il pagamento, i partner privati versano a DEV4U la propria quota secondo il prospetto di ripartizione."
+    },
+    {
+      "data": "2026-12-01",
       "titolo": "Olympos Hub chiede un incontro sul personale di progetto",
       "sintesi": "Olympos Hub chiede un incontro di confronto, anche da remoto, sull'impostazione del personale per HS – HumanSeal: dopo il confronto con il consulente del lavoro l'ipotesi di assunzione risulta difficile da percorrere.",
-      "nota_interna": "Email di S. Gasperoni a c.abatecola del 01/12 alle 11:08, oggetto «Incontro», cc L. Ciampi e C. Pezzotta. Indisponibile il 02/12 mattina. Data da proporre. 01/12 15:11: L. Ciampi ha proposto a S. Gasperoni un incontro in sede NOREMA martedì 15/12 alle 10:00 o alle 12:00; in attesa di scelta dell'orario.",
+      "nota_interna": "Email di S. Gasperoni a c.abatecola del 01/12 alle 11:08, oggetto «Incontro», cc L. Ciampi e C. Pezzotta. Indisponibile il 02/12 mattina. Data da proporre. 01/12 15:11: L. Ciampi ha proposto a S. Gasperoni un incontro in sede NOREMA martedì 15/12 alle 10:00 o alle 12:00; 15:56: S. Gasperoni sceglie martedì 15/12 alle 10:00 (vedi Riunioni).",
       "interna": true
     }
   ],
@@ -730,6 +736,13 @@
       "esito": "In programma il 17/11/2026 dalle 10:00 alle 11:00 presso la sede NOREMA (Via di San Martino ai Monti 34, Roma).",
       "interna": true,
       "nota_interna": "Invito «STEP Human Seal» inviato da step@norema.eu il 12/11 alle 16:02 a Sandy e Claudio (Olympos Hub), C. Abatecola, L. Ciampi; accettato da Claudia e Lucia. Ordine del giorno non indicato nell'invito."
+    },
+    {
+      "data": "2026-12-15",
+      "titolo": "Incontro NOREMA – Olympos Hub sul personale di progetto (sede NOREMA)",
+      "esito": "In programma martedì 15/12/2026 alle 10:00 presso la sede NOREMA (Via di San Martino ai Monti 34, Roma).",
+      "interna": true,
+      "nota_interna": "Concordato via email tra L. Ciampi e S. Gasperoni (01/12, 15:11 proposta 10:00 o 12:00; 15:56 scelta delle 10:00), cc C. Abatecola. Tema: impostazione del personale Olympos Hub (assunzione difficile; ipotesi B.2.2/B.2/B.3). Invito in calendario non ancora risultante."
     }
   ],
   "documenti": [

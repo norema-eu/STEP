@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-01T15:45:00+01:00",
+ "aggiornato": "2026-12-01T16:45:00+01:00",
  "fonte": "Fonti: comunicazione di concessione Lazio Innova (prot. LISPA 0033570 del 24/09/2026), Det. G12471 del 15/09/2026 (BURL n. 75 del 17/09/2026, Allegati A e B), formulario/proposta progettuale definitiva (18/07/2025), piano costi approvato da GeCoWEB Plus (estrazione 22/10/2026), corrispondenza di partenariato e PEC (luglio 2025 – ottobre 2026).",
  "progetto": {
   "acronimo": "HS – HumanSeal",
@@ -651,6 +651,11 @@
    "data": "2026-12-01",
    "titolo": "Pagamento della fattura notarile dell'ATS: indicazioni al capofila",
    "sintesi": "Il capofila DEV4U può procedere al pagamento sulla base del progetto di fattura dello Studio Floridi, con causale «ATS del 23/11/2026 - Progetto Human Seal». La fattura elettronica sarà emessa successivamente dallo studio. La spesa notarile per la costituzione dell'ATS non rientra tra le spese ammissibili del progetto."
+  },
+  {
+   "data": "2026-12-01",
+   "titolo": "Pagamento allo Studio Floridi per la stipula dell'ATS",
+   "sintesi": "Il capofila DEV4U ha effettuato il 01/12/2026 il bonifico allo Studio Floridi per la stipula dell'ATS del 23/11/2026, sulla base del progetto di fattura del 12/11/2026, e ha trasmesso la ricevuta allo studio chiedendo conferma di ricezione. Resta da ricevere la fattura elettronica."
   }
  ],
  "riunioni": [
