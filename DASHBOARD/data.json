@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-01T17:45:00+01:00",
+ "aggiornato": "2026-12-02T16:45:00+01:00",
  "progetti": [
   {
    "acronimo": "HS – HumanSeal",
@@ -774,7 +774,7 @@
      "stato": "risolta"
     }
    ],
-   "aggiornato": "2026-12-01T17:45:00+01:00"
+   "aggiornato": "2026-12-02T16:45:00+01:00"
   },
   {
    "acronimo": "SPACE.AI",
@@ -997,11 +997,12 @@
      "stato": "completato"
     },
     {
-     "data": null,
+     "data": "2027-01-16",
      "titolo": "Sottoscrizione Atto di Impegno",
-     "descrizione": "Dopo l'atto di concessione. Fissa l'avvio del cronoprogramma (mese 1).",
-     "chi": "Tutti i partner",
-     "stato": "da_avviare"
+     "descrizione": "Atto di Impegno ricevuto dal capofila via PEC da Lazio Innova il 02/12/2026 (prot. 0044544). Va firmato digitalmente dal legale rappresentante della mandataria e trasmesso a incentivi@pec.lazioinnova.it entro 45 giorni dalla ricezione, corredato dall'atto notarile di costituzione dell'aggregazione (art. 10 dell'Avviso). Va riportato il CUP F89J26001240004. Fissa l'avvio del cronoprogramma (mese 1). Dopo la ricezione dell'Atto di Impegno si procede con l'emissione della polizza fideiussoria e con la richiesta dell'anticipo (entro il 06/01/2027).",
+     "chi": "IPTSAT (mandataria)",
+     "stato": "in_corso",
+     "nota_interna": "Termine calcolato: 45 giorni dal 02/12/2026 = 16/01/2027 (oltre: invito ad adempiere entro ulteriori 10 giorni, poi rinuncia, art. 10 Avviso). Il termine utile per l'anticipo resta il 06/01/2027: conviene trasmettere l'Atto di Impegno prima. Contenuto della PEC (allegati) non leggibile dal connettore: verificare scheda di progetto e modulo conto corrente come per HS."
     },
     {
      "data": "2028-10-08",
@@ -1086,7 +1087,7 @@
      "nota_interna": "Bozze di email di C. Mirabella del 03/11 per IPTSAT, ReadyLab e Dipartimento SBAI (inviate a Claudia per revisione). Rischio economico: ~52.200 € IPTSAT e ~82.800 € ReadyLab se non risolto. 03/11: risposto a Sapienza sul post-doc (B.1 dipendente; costo standard vs effettivo da chiedere a Lazio Innova). 18/11 13:01: T. Di Silvio (IPTSAT) chiede indicazioni su: riassunzione di A. Caroselli (contratto scaduto il 31/12/2025) dal 01/01/2027; sostituzione di S. Ricci (uscita) con figura di pari livello entro gennaio 2027; ore di S. De Gennaro (uscito) da attribuire a R. Napoleoni; eventuali comunicazioni a Lazio Innova. Risposta da dare."
     }
    ],
-   "aggiornato": "2026-11-30T12:45:00+01:00"
+   "aggiornato": "2026-12-02T16:45:00+01:00"
   }
  ],
  "tutor": {
