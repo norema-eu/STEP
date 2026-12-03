@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-03T11:45:00+01:00",
+  "aggiornato": "2026-12-03T14:45:00+01:00",
   "fonte": "Fonti: Det. G13392 del 02/10/2026 (BURL n. 81 suppl. 1 del 08/10/2026, Allegati A e B); comunicazione di concessione Lazio Innova (prot. LISPA 0036564 del 14/10/2026); piano costi approvato GeCoWEB Plus (dettaglio del 22/10/2026); formulario presentato (proposta progettuale) e bozza del contratto di aggregazione allegata alla domanda; corrispondenza di partenariato (email Outlook dal 15/07/2025 al 26/10/2026).",
   "progetto": {
     "acronimo": "PRONTI VIA",
@@ -614,6 +614,12 @@
       "titolo": "Polizza fideiussoria: documentazione integrativa trasmessa all'agenzia",
       "sintesi": "Trasmessi all'agenzia assicurativa i dati della richiesta di preventivo per la polizza a garanzia dell'anticipo (contraente RO Technology, ente garantito Lazio Innova, durata pari al periodo di realizzazione più 12 mesi con proroga automatica) e la documentazione integrativa richiesta per l'istruttoria della compagnia: visura, bilanci, formulario e prospetto di anticipo.",
       "nota_interna": "Email di L. Ciampi (cc step@) del 03/12 alle 11:23 all'agenzia Roma Clodio (Generali), in risposta alla richiesta delle 10:58 di visura, ultimo bilancio, lettera del bando ed eventuale obbligato per ottenere l'avallo della direzione generale e l'apertura della linea di credito. Richiesta unica per HS e PRONTI VIA. Importo da garantire indicato: € 166.220,32 (nella scadenza è riportato € 166.220,31: differenza di arrotondamento da verificare). Allegate anche le dichiarazioni dei redditi dei soci (dati personali: non pubblicare). In attesa del preventivo."
+    },
+    {
+      "data": "2026-12-03",
+      "titolo": "Spese notarili dell'ATS: distinte di pagamento e dati di fatturazione trasmessi allo studio",
+      "sintesi": "Trasmesse allo Studio Floridi le distinte dei pagamenti effettuati dai capofila delle tre ATS stipulate il 23/11/2026 (SPACE.AI, PRONTI VIA e HS – HumanSeal), insieme ai dati di fatturazione dei capofila, per l'emissione delle fatture elettroniche relative alla costituzione delle ATS.",
+      "nota_interna": "Email di L. Ciampi da step@ ad a.casentini@studiofloridi.it del 03/12 alle 14:13 (oggetto «Trasmissione distinte soggetti capofila ATS del 23/11/2026 e dati di fatturazione»). Allegati: «disposizioni-online.pdf», «Bonifico_01-12-2026_DEV4U_ATS-del-23-11-2026-Progetto-Human-Seal.pdf», «Distinta floridi.pdf». Da verificare: nel testo il codice SDI indicato per RO Technology (M5UXCR1) coincide con quello di DEV4U; DEV4U è indicata come «DEV4U SRL - DEV4U SRLS». In attesa delle fatture elettroniche dello studio."
     }
   ],
   "riunioni": [

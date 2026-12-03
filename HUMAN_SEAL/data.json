@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-03T12:45:00+01:00",
+  "aggiornato": "2026-12-03T14:45:00+01:00",
   "fonte": "Fonti: comunicazione di concessione Lazio Innova (prot. LISPA 0033570 del 24/09/2026), Det. G12471 del 15/09/2026 (BURL n. 75 del 17/09/2026, Allegati A e B), formulario/proposta progettuale definitiva (18/07/2025), piano costi approvato da GeCoWEB Plus (estrazione 22/10/2026), corrispondenza di partenariato e PEC (luglio 2025 – ottobre 2026).",
   "progetto": {
     "acronimo": "HS – HumanSeal",
@@ -728,6 +728,12 @@
       "interna": true,
       "sintesi": "Il capofila DEV4U ha trasmesso i dati di fatturazione da inoltrare allo studio notarile per l'emissione della fattura elettronica relativa alla stipula dell'ATS.",
       "nota_interna": "Email di L. Ciampi da step@ a M. Patitucci del 03/12 alle 11:30 (oggetto «HUMAN SEAL CUP F89J26001110007: Dati di fatturazione - DEV4U»): già chiesti da Claudia il 01/12, ancora non ricevuti. 03/12 12:36: M. Patitucci ha risposto a step@ con i dati di fatturazione di DEV4U (da inoltrare all'amministrazione dello Studio Floridi)."
+    },
+    {
+      "data": "2026-12-03",
+      "titolo": "Spese notarili dell'ATS: distinte di pagamento e dati di fatturazione trasmessi allo studio",
+      "sintesi": "Trasmesse allo Studio Floridi le distinte dei pagamenti effettuati dai capofila delle tre ATS stipulate il 23/11/2026 (SPACE.AI, PRONTI VIA e HS – HumanSeal), insieme ai dati di fatturazione dei capofila, per l'emissione delle fatture elettroniche relative alla costituzione delle ATS.",
+      "nota_interna": "Email di L. Ciampi da step@ ad a.casentini@studiofloridi.it del 03/12 alle 14:13 (oggetto «Trasmissione distinte soggetti capofila ATS del 23/11/2026 e dati di fatturazione»). Allegati: «disposizioni-online.pdf», «Bonifico_01-12-2026_DEV4U_ATS-del-23-11-2026-Progetto-Human-Seal.pdf», «Distinta floridi.pdf». Da verificare: nel testo il codice SDI indicato per RO Technology (M5UXCR1) coincide con quello di DEV4U; DEV4U è indicata come «DEV4U SRL - DEV4U SRLS». In attesa delle fatture elettroniche dello studio."
     }
   ],
   "riunioni": [

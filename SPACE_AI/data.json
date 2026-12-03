@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-03T12:45:00+01:00",
+  "aggiornato": "2026-12-03T14:45:00+01:00",
   "fonte": "Fonti: comunicazione di concessione Lazio Innova (Det. G13392, BURL n. 81 suppl. 1 del 08/10/2026), proposta progettuale, corrispondenza di partenariato.",
   "progetto": {
     "acronimo": "SPACE.AI",
@@ -559,6 +559,12 @@
       "titolo": "Polizza fideiussoria: versione finale per l'emissione",
       "sintesi": "Il capofila IPTSAT trasmette la versione finale della polizza fideiussoria per l'anticipo, pronta per l'emissione, con il testo di polizza, l'atto di coobbligazione e le modifiche concordate.",
       "nota_interna": "Email di T. Di Silvio (IPTSAT) a Claudia e C. Mirabella (cc L. Ciampi) del 03/12 alle 12:23, inoltrata a step@ alle 12:24. Allegati «testo iptsat.pdf», «coobligazione.pdf», «modifiche iptast.pdf» (non letti: verificarne il contenuto prima dell'emissione)."
+    },
+    {
+      "data": "2026-12-03",
+      "titolo": "Spese notarili dell'ATS: distinte di pagamento e dati di fatturazione trasmessi allo studio",
+      "sintesi": "Trasmesse allo Studio Floridi le distinte dei pagamenti effettuati dai capofila delle tre ATS stipulate il 23/11/2026 (SPACE.AI, PRONTI VIA e HS – HumanSeal), insieme ai dati di fatturazione dei capofila, per l'emissione delle fatture elettroniche relative alla costituzione delle ATS.",
+      "nota_interna": "Email di L. Ciampi da step@ ad a.casentini@studiofloridi.it del 03/12 alle 14:13 (oggetto «Trasmissione distinte soggetti capofila ATS del 23/11/2026 e dati di fatturazione»). Allegati: «disposizioni-online.pdf», «Bonifico_01-12-2026_DEV4U_ATS-del-23-11-2026-Progetto-Human-Seal.pdf», «Distinta floridi.pdf». Da verificare: nel testo il codice SDI indicato per RO Technology (M5UXCR1) coincide con quello di DEV4U; DEV4U è indicata come «DEV4U SRL - DEV4U SRLS». In attesa delle fatture elettroniche dello studio."
     }
   ],
   "riunioni": [
