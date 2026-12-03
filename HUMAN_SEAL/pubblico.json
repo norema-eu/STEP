@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-01T17:45:00+01:00",
+ "aggiornato": "2026-12-03T11:45:00+01:00",
  "fonte": "Fonti: comunicazione di concessione Lazio Innova (prot. LISPA 0033570 del 24/09/2026), Det. G12471 del 15/09/2026 (BURL n. 75 del 17/09/2026, Allegati A e B), formulario/proposta progettuale definitiva (18/07/2025), piano costi approvato da GeCoWEB Plus (estrazione 22/10/2026), corrispondenza di partenariato e PEC (luglio 2025 – ottobre 2026).",
  "progetto": {
   "acronimo": "HS – HumanSeal",
@@ -656,6 +656,11 @@
    "data": "2026-12-01",
    "titolo": "Pagamento allo Studio Floridi per la stipula dell'ATS",
    "sintesi": "Il capofila DEV4U ha effettuato il 01/12/2026 il bonifico allo Studio Floridi per la stipula dell'ATS del 23/11/2026, sulla base del progetto di fattura del 12/11/2026, e ha trasmesso la ricevuta allo studio chiedendo conferma di ricezione. Resta da ricevere la fattura elettronica."
+  },
+  {
+   "data": "2026-12-03",
+   "titolo": "Polizza fideiussoria: documentazione integrativa trasmessa all'agenzia",
+   "sintesi": "Trasmessi all'agenzia assicurativa i dati della richiesta di preventivo per la polizza a garanzia dell'anticipo (contraente DEV4U, ente garantito Lazio Innova, durata pari al periodo di realizzazione più 12 mesi con proroga automatica) e la documentazione integrativa richiesta per l'istruttoria della compagnia: visura, bilanci, formulario e prospetto di anticipo."
   }
  ],
  "riunioni": [
