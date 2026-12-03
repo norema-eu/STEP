@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-02T16:45:00+01:00",
+ "aggiornato": "2026-12-03T10:45:00+01:00",
  "progetti": [
   {
    "acronimo": "HS – HumanSeal",
@@ -677,11 +677,12 @@
      "stato": "completato"
     },
     {
-     "data": null,
+     "data": "2027-01-16",
      "titolo": "Sottoscrizione Atto di Impegno",
-     "descrizione": "Dopo l'atto di concessione. Fissa l'avvio del cronoprogramma (mese 1).",
-     "chi": "Tutti i partner",
-     "stato": "da_avviare"
+     "descrizione": "Atto di Impegno ricevuto dal capofila via PEC da Lazio Innova il 02/12/2026 (prot. 0044548), con la scheda di progetto e il modulo del conto corrente. Va firmato digitalmente dal legale rappresentante della mandataria e trasmesso a incentivi@pec.lazioinnova.it entro 45 giorni dalla ricezione, corredato dall'atto notarile di costituzione dell'aggregazione e dal modulo del conto corrente compilato e firmato (art. 10 dell'Avviso). Va riportato il CUP F89J26001200004. Fissa l'avvio del cronoprogramma (mese 1). Segue l'emissione della polizza fideiussoria e la richiesta dell'anticipo (entro il 06/01/2027).",
+     "chi": "RO Technology (mandataria)",
+     "stato": "in_corso",
+     "nota_interna": "Termine calcolato: 45 giorni dal 02/12/2026 = 16/01/2027 (oltre: invito ad adempiere entro ulteriori 10 giorni, poi rinuncia, art. 10 Avviso). Il termine utile per l'anticipo resta il 06/01/2027. 03/12 09:48: G. Rossi (RO Technology) ha inoltrato la PEC a Claudia chiedendo conferma dei documenti da inviare e se la scheda costi (allegato SCHEDA_A0896-2025-095563) vada firmata e trasmessa: da riscontrare."
     },
     {
      "data": "2028-10-08",
@@ -774,7 +775,7 @@
      "stato": "risolta"
     }
    ],
-   "aggiornato": "2026-12-02T16:45:00+01:00"
+   "aggiornato": "2026-12-03T10:45:00+01:00"
   },
   {
    "acronimo": "SPACE.AI",

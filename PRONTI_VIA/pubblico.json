@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-02T16:45:00+01:00",
+ "aggiornato": "2026-12-03T10:45:00+01:00",
  "fonte": "Fonti: Det. G13392 del 02/10/2026 (BURL n. 81 suppl. 1 del 08/10/2026, Allegati A e B); comunicazione di concessione Lazio Innova (prot. LISPA 0036564 del 14/10/2026); piano costi approvato GeCoWEB Plus (dettaglio del 22/10/2026); formulario presentato (proposta progettuale) e bozza del contratto di aggregazione allegata alla domanda; corrispondenza di partenariato (email Outlook dal 15/07/2025 al 26/10/2026).",
  "progetto": {
   "acronimo": "PRONTI VIA",
@@ -272,11 +272,11 @@
    "stato": "completato"
   },
   {
-   "data": null,
+   "data": "2027-01-16",
    "titolo": "Sottoscrizione Atto di Impegno",
-   "descrizione": "Dopo l'atto di concessione. Fissa l'avvio del cronoprogramma (mese 1).",
-   "chi": "Tutti i partner",
-   "stato": "da_avviare"
+   "descrizione": "Atto di Impegno ricevuto dal capofila via PEC da Lazio Innova il 02/12/2026 (prot. 0044548), con la scheda di progetto e il modulo del conto corrente. Va firmato digitalmente dal legale rappresentante della mandataria e trasmesso a incentivi@pec.lazioinnova.it entro 45 giorni dalla ricezione, corredato dall'atto notarile di costituzione dell'aggregazione e dal modulo del conto corrente compilato e firmato (art. 10 dell'Avviso). Va riportato il CUP F89J26001200004. Fissa l'avvio del cronoprogramma (mese 1). Segue l'emissione della polizza fideiussoria e la richiesta dell'anticipo (entro il 06/01/2027).",
+   "chi": "RO Technology (mandataria)",
+   "stato": "in_corso"
   },
   {
    "data": "2028-10-08",
@@ -546,6 +546,11 @@
    "data": "2026-12-01",
    "titolo": "Saldata dal capofila la fattura notarile per la stipula dell'ATS",
    "sintesi": "Il capofila RO Technology ha trasmesso la contabile del pagamento del progetto di fattura dello Studio Floridi relativo alla stipula dell'ATS del 23/11/2026."
+  },
+  {
+   "data": "2026-12-02",
+   "titolo": "Lazio Innova trasmette l'Atto di Impegno",
+   "sintesi": "Lazio Innova ha trasmesso via PEC al capofila RO Technology l'Atto di Impegno relativo alla domanda A0896-2025-095563 (prot. 0044548 del 02/12/2026), con la scheda di progetto e il modulo del conto corrente. L'atto va sottoscritto dalla mandataria e trasmesso con l'atto notarile di costituzione dell'ATS; a seguire l'emissione della polizza fideiussoria e la richiesta dell'anticipo."
   }
  ],
  "riunioni": [
@@ -599,7 +604,9 @@
   {
    "nome": "Atto di Impegno",
    "categoria": "Documenti di progetto",
-   "stato": "da_avviare"
+   "stato": "in_corso",
+   "data": "2026-12-02",
+   "nota": "ricevuto dal capofila via PEC il 02/12/2026 (prot. 0044548); da firmare e trasmettere entro 45 giorni con l'atto notarile dell'ATS e il modulo del conto corrente"
   }
  ],
  "lazio_innova": {
