@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-03T14:45:00+01:00",
+  "aggiornato": "2026-12-03T15:45:00+01:00",
   "fonte": "Fonti: Det. G13392 del 02/10/2026 (BURL n. 81 suppl. 1 del 08/10/2026, Allegati A e B); comunicazione di concessione Lazio Innova (prot. LISPA 0036564 del 14/10/2026); piano costi approvato GeCoWEB Plus (dettaglio del 22/10/2026); formulario presentato (proposta progettuale) e bozza del contratto di aggregazione allegata alla domanda; corrispondenza di partenariato (email Outlook dal 15/07/2025 al 26/10/2026).",
   "progetto": {
     "acronimo": "PRONTI VIA",
@@ -280,7 +280,7 @@
       "descrizione": "Atto di Impegno ricevuto dal capofila via PEC da Lazio Innova il 02/12/2026 (prot. 0044548), con la scheda di progetto e il modulo del conto corrente. Va firmato digitalmente dal legale rappresentante della mandataria e trasmesso a incentivi@pec.lazioinnova.it entro 45 giorni dalla ricezione, corredato dall'atto notarile di costituzione dell'aggregazione e dal modulo del conto corrente compilato e firmato (art. 10 dell'Avviso). Va riportato il CUP F89J26001200004. Fissa l'avvio del cronoprogramma (mese 1). Segue l'emissione della polizza fideiussoria e la richiesta dell'anticipo (entro il 06/01/2027).",
       "chi": "RO Technology (mandataria)",
       "stato": "in_corso",
-      "nota_interna": "Termine calcolato: 45 giorni dal 02/12/2026 = 16/01/2027 (oltre: invito ad adempiere entro ulteriori 10 giorni, poi rinuncia, art. 10 Avviso). Il termine utile per l'anticipo resta il 06/01/2027. 03/12 09:48: G. Rossi (RO Technology) ha inoltrato la PEC a Claudia chiedendo conferma dei documenti da inviare e se la scheda costi (allegato SCHEDA_A0896-2025-095563) vada firmata e trasmessa: da riscontrare."
+      "nota_interna": "Termine calcolato: 45 giorni dal 02/12/2026 = 16/01/2027 (oltre: invito ad adempiere entro ulteriori 10 giorni, poi rinuncia, art. 10 Avviso). Il termine utile per l'anticipo resta il 06/01/2027. 03/12 09:48: G. Rossi (RO Technology) ha inoltrato la PEC a Claudia chiedendo conferma dei documenti da inviare e se la scheda costi (allegato SCHEDA_A0896-2025-095563) vada firmata e trasmessa. 03/12 15:25: L. Ciampi (step@) ha confermato l'elenco dei documenti indicato da G. Rossi (Atto di Impegno in PDF firmato digitalmente, atto notarile dell'ATS, modulo conto corrente firmato) e ha precisato che non risultano indicazioni che richiedano l'invio dell'Allegato 1 – Scheda costi (riscontro della tutor non ancora ricevuto); il capofila può comunque allegarlo. G. Rossi ha ringraziato alle 15:30."
     },
     {
       "data": "2028-10-08",
@@ -620,6 +620,12 @@
       "titolo": "Spese notarili dell'ATS: distinte di pagamento e dati di fatturazione trasmessi allo studio",
       "sintesi": "Trasmesse allo Studio Floridi le distinte dei pagamenti effettuati dai capofila delle tre ATS stipulate il 23/11/2026 (SPACE.AI, PRONTI VIA e HS – HumanSeal), insieme ai dati di fatturazione dei capofila, per l'emissione delle fatture elettroniche relative alla costituzione delle ATS.",
       "nota_interna": "Email di L. Ciampi da step@ ad a.casentini@studiofloridi.it del 03/12 alle 14:13 (oggetto «Trasmissione distinte soggetti capofila ATS del 23/11/2026 e dati di fatturazione»). Allegati: «disposizioni-online.pdf», «Bonifico_01-12-2026_DEV4U_ATS-del-23-11-2026-Progetto-Human-Seal.pdf», «Distinta floridi.pdf». Da verificare: nel testo il codice SDI indicato per RO Technology (M5UXCR1) coincide con quello di DEV4U; DEV4U è indicata come «DEV4U SRL - DEV4U SRLS». In attesa delle fatture elettroniche dello studio."
+    },
+    {
+      "data": "2026-12-03",
+      "titolo": "Atto di Impegno: documenti da trasmettere a Lazio Innova",
+      "sintesi": "Condiviso con il capofila RO Technology l'elenco dei documenti da trasmettere a Lazio Innova: Atto di Impegno in PDF firmato digitalmente dal legale rappresentante, atto notarile di costituzione dell'ATS e modulo del conto corrente compilato e firmato digitalmente. L'invio dell'Allegato 1 – Scheda costi non risulta espressamente richiesto; il capofila può comunque allegarlo.",
+      "nota_interna": "Email di G. Rossi a Claudia del 03/12 alle 09:48, inoltrata a step@ alle 11:23; risposta di L. Ciampi da step@ (cc Claudia) alle 15:25; ringraziamento di G. Rossi alle 15:30. Punto sulla scheda costi chiesto alla tutor, senza riscontro al momento."
     }
   ],
   "riunioni": [

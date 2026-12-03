@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-03T14:45:00+01:00",
+ "aggiornato": "2026-12-03T15:45:00+01:00",
  "fonte": "Fonti: Det. G13392 del 02/10/2026 (BURL n. 81 suppl. 1 del 08/10/2026, Allegati A e B); comunicazione di concessione Lazio Innova (prot. LISPA 0036564 del 14/10/2026); piano costi approvato GeCoWEB Plus (dettaglio del 22/10/2026); formulario presentato (proposta progettuale) e bozza del contratto di aggregazione allegata alla domanda; corrispondenza di partenariato (email Outlook dal 15/07/2025 al 26/10/2026).",
  "progetto": {
   "acronimo": "PRONTI VIA",
@@ -561,6 +561,11 @@
    "data": "2026-12-03",
    "titolo": "Spese notarili dell'ATS: distinte di pagamento e dati di fatturazione trasmessi allo studio",
    "sintesi": "Trasmesse allo Studio Floridi le distinte dei pagamenti effettuati dai capofila delle tre ATS stipulate il 23/11/2026 (SPACE.AI, PRONTI VIA e HS – HumanSeal), insieme ai dati di fatturazione dei capofila, per l'emissione delle fatture elettroniche relative alla costituzione delle ATS."
+  },
+  {
+   "data": "2026-12-03",
+   "titolo": "Atto di Impegno: documenti da trasmettere a Lazio Innova",
+   "sintesi": "Condiviso con il capofila RO Technology l'elenco dei documenti da trasmettere a Lazio Innova: Atto di Impegno in PDF firmato digitalmente dal legale rappresentante, atto notarile di costituzione dell'ATS e modulo del conto corrente compilato e firmato digitalmente. L'invio dell'Allegato 1 – Scheda costi non risulta espressamente richiesto; il capofila può comunque allegarlo."
   }
  ],
  "riunioni": [
