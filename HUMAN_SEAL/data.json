@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-03T14:45:00+01:00",
+  "aggiornato": "2026-12-04T11:45:00+01:00",
   "fonte": "Fonti: comunicazione di concessione Lazio Innova (prot. LISPA 0033570 del 24/09/2026), Det. G12471 del 15/09/2026 (BURL n. 75 del 17/09/2026, Allegati A e B), formulario/proposta progettuale definitiva (18/07/2025), piano costi approvato da GeCoWEB Plus (estrazione 22/10/2026), corrispondenza di partenariato e PEC (luglio 2025 – ottobre 2026).",
   "progetto": {
     "acronimo": "HS – HumanSeal",
@@ -734,6 +734,12 @@
       "titolo": "Spese notarili dell'ATS: distinte di pagamento e dati di fatturazione trasmessi allo studio",
       "sintesi": "Trasmesse allo Studio Floridi le distinte dei pagamenti effettuati dai capofila delle tre ATS stipulate il 23/11/2026 (SPACE.AI, PRONTI VIA e HS – HumanSeal), insieme ai dati di fatturazione dei capofila, per l'emissione delle fatture elettroniche relative alla costituzione delle ATS.",
       "nota_interna": "Email di L. Ciampi da step@ ad a.casentini@studiofloridi.it del 03/12 alle 14:13 (oggetto «Trasmissione distinte soggetti capofila ATS del 23/11/2026 e dati di fatturazione»). Allegati: «disposizioni-online.pdf», «Bonifico_01-12-2026_DEV4U_ATS-del-23-11-2026-Progetto-Human-Seal.pdf», «Distinta floridi.pdf». Da verificare: nel testo il codice SDI indicato per RO Technology (M5UXCR1) coincide con quello di DEV4U; DEV4U è indicata come «DEV4U SRL - DEV4U SRLS». In attesa delle fatture elettroniche dello studio."
+    },
+    {
+      "data": "2026-12-04",
+      "titolo": "Atto di Impegno: richiesta di conferma su procedura e documentazione",
+      "sintesi": "Chiesta alla tutor di Lazio Innova conferma sulla modalità di trasmissione dell'Atto di Impegno da parte dei capofila (portale o PEC) e sulla documentazione da allegare (Atto di Impegno firmato digitalmente, atto notarile dell'ATS, allegato sul conto corrente), compresa l'eventuale sottoscrizione dell'Allegato 1 – Scheda costi. In attesa di riscontro.",
+      "nota_interna": "Email di L. Ciampi da step@ a i.spinuso@lazioinnova.it del 04/12/2026, valida per i tre progetti."
     }
   ],
   "riunioni": [

@@ -1,9 +1,20 @@
 {
-  "tutor": {"nome": "Ida Spinuso", "ente": "Lazio Innova", "email": "i.spinuso@lazioinnova.it", "progetti": ["SPACE_AI", "PRONTI_VIA", "HUMAN_SEAL"]},
+  "tutor": {
+    "nome": "Ida Spinuso",
+    "ente": "Lazio Innova",
+    "email": "i.spinuso@lazioinnova.it",
+    "progetti": [
+      "SPACE_AI",
+      "PRONTI_VIA",
+      "HUMAN_SEAL"
+    ]
+  },
   "interlocuzioni": [
     {
       "data": "2026-11-02",
-      "progetti": ["SPACE_AI"],
+      "progetti": [
+        "SPACE_AI"
+      ],
       "canale": "Colloquio con la tutor",
       "con": "Claudia Abatecola (NOREMA)",
       "punti": [
@@ -12,6 +23,24 @@
       ],
       "azioni": [
         "Inserire nell'ATS la clausola sul trasferimento dei pagamenti dal capofila ai partner."
+      ]
+    },
+    {
+      "data": "2026-12-04",
+      "progetti": [
+        "SPACE_AI",
+        "PRONTI_VIA",
+        "HUMAN_SEAL"
+      ],
+      "canale": "Email",
+      "con": "Lucia Ciampi (NOREMA)",
+      "punti": [
+        "Richiesta di conferma sulla modalità di trasmissione dell'Atto di Impegno da parte dei capofila (portale dedicato o PEC).",
+        "Documentazione ipotizzata: Atto di Impegno in PDF firmato digitalmente, atto notarile di costituzione dell'aggregazione, allegato sul conto corrente firmato digitalmente.",
+        "Chiesto se l'Allegato 1 (Scheda costi) debba essere sottoscritto e allegato in questa fase."
+      ],
+      "azioni": [
+        "In attesa del riscontro della tutor."
       ]
     }
   ]

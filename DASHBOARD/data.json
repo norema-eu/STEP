@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-03T15:45:00+01:00",
+ "aggiornato": "2026-12-04T11:45:00+01:00",
  "progetti": [
   {
    "acronimo": "HS – HumanSeal",
@@ -457,7 +457,7 @@
      "nota_interna": "20/11 15:21: Microsis avvisata da NOREMA; la delibera va girata allo Studio Floridi appena ricevuta (prima della stipula del 23/11 ore 16:00). 20/11 17:24: R. Antoniucci (Microsis) invia a Claudia il verbale autenticato del CdA (disponibile a un ulteriore CdA lunedì se servisse); 18:08: Claudia lo inoltra allo Studio Floridi."
     }
    ],
-   "aggiornato": "2026-12-03T14:45:00+01:00"
+   "aggiornato": "2026-12-04T11:45:00+01:00"
   },
   {
    "acronimo": "PRONTI VIA",
@@ -775,7 +775,7 @@
      "stato": "risolta"
     }
    ],
-   "aggiornato": "2026-12-03T15:45:00+01:00"
+   "aggiornato": "2026-12-04T11:45:00+01:00"
   },
   {
    "acronimo": "SPACE.AI",
@@ -1088,7 +1088,7 @@
      "nota_interna": "Bozze di email di C. Mirabella del 03/11 per IPTSAT, ReadyLab e Dipartimento SBAI (inviate a Claudia per revisione). Rischio economico: ~52.200 € IPTSAT e ~82.800 € ReadyLab se non risolto. 03/11: risposto a Sapienza sul post-doc (B.1 dipendente; costo standard vs effettivo da chiedere a Lazio Innova). 18/11 13:01: T. Di Silvio (IPTSAT) chiede indicazioni su: riassunzione di A. Caroselli (contratto scaduto il 31/12/2025) dal 01/01/2027; sostituzione di S. Ricci (uscita) con figura di pari livello entro gennaio 2027; ore di S. De Gennaro (uscito) da attribuire a R. Napoleoni; eventuali comunicazioni a Lazio Innova. Risposta da dare."
     }
    ],
-   "aggiornato": "2026-12-03T14:45:00+01:00"
+   "aggiornato": "2026-12-04T11:45:00+01:00"
   }
  ],
  "tutor": {
@@ -1115,6 +1115,24 @@
    ],
    "azioni": [
     "Inserire nell'ATS la clausola sul trasferimento dei pagamenti dal capofila ai partner."
+   ]
+  },
+  {
+   "data": "2026-12-04",
+   "progetti": [
+    "SPACE_AI",
+    "PRONTI_VIA",
+    "HUMAN_SEAL"
+   ],
+   "canale": "Email",
+   "con": "Lucia Ciampi (NOREMA)",
+   "punti": [
+    "Richiesta di conferma sulla modalità di trasmissione dell'Atto di Impegno da parte dei capofila (portale dedicato o PEC).",
+    "Documentazione ipotizzata: Atto di Impegno in PDF firmato digitalmente, atto notarile di costituzione dell'aggregazione, allegato sul conto corrente firmato digitalmente.",
+    "Chiesto se l'Allegato 1 (Scheda costi) debba essere sottoscritto e allegato in questa fase."
+   ],
+   "azioni": [
+    "In attesa del riscontro della tutor."
    ]
   }
  ],
