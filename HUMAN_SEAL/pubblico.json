@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04T11:45:00+01:00",
+ "aggiornato": "2026-12-04T17:45:00+01:00",
  "fonte": "Fonti: comunicazione di concessione Lazio Innova (prot. LISPA 0033570 del 24/09/2026), Det. G12471 del 15/09/2026 (BURL n. 75 del 17/09/2026, Allegati A e B), formulario/proposta progettuale definitiva (18/07/2025), piano costi approvato da GeCoWEB Plus (estrazione 22/10/2026), corrispondenza di partenariato e PEC (luglio 2025 – ottobre 2026).",
  "progetto": {
   "acronimo": "HS – HumanSeal",
@@ -671,6 +671,11 @@
    "data": "2026-12-04",
    "titolo": "Atto di Impegno: richiesta di conferma su procedura e documentazione",
    "sintesi": "Chiesta alla tutor di Lazio Innova conferma sulla modalità di trasmissione dell'Atto di Impegno da parte dei capofila (portale o PEC) e sulla documentazione da allegare (Atto di Impegno firmato digitalmente, atto notarile dell'ATS, allegato sul conto corrente), compresa l'eventuale sottoscrizione dell'Allegato 1 – Scheda costi. In attesa di riscontro."
+  },
+  {
+   "data": "2026-12-04",
+   "titolo": "Quote dei partner per il costo dell'atto costitutivo dell'ATS",
+   "sintesi": "Il capofila, che ha anticipato l'intero compenso del notaio, riepiloga lo stato dei versamenti delle quote secondo il prospetto di ripartizione: la quota di Main Project risulta già versata; restano da versare a DEV4U le quote di Olympos Hub (€ 289,91), NOREMA (€ 313,65) e Microsis (€ 294,90)."
   }
  ],
  "riunioni": [
