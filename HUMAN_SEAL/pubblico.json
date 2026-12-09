@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09T13:41:00+01:00",
+ "aggiornato": "2026-12-09T18:45:00+01:00",
  "fonte": "Fonti: comunicazione di concessione Lazio Innova (prot. LISPA 0033570 del 24/09/2026), Det. G12471 del 15/09/2026 (BURL n. 75 del 17/09/2026, Allegati A e B), formulario/proposta progettuale definitiva (18/07/2025), piano costi approvato da GeCoWEB Plus (estrazione 22/10/2026), corrispondenza di partenariato e PEC (luglio 2025 – ottobre 2026).",
  "progetto": {
   "acronimo": "HS – HumanSeal",
@@ -346,7 +346,7 @@
   {
    "data": "2026-12-25",
    "titolo": "Sottoscrizione Atto di Impegno",
-   "descrizione": "Atto di Impegno ricevuto da Lazio Innova via PEC il 10/11/2026 (prot. 0041094). Va firmato digitalmente dal legale rappresentante della mandataria e trasmesso a incentivi@pec.lazioinnova.it entro 45 giorni dalla ricezione, corredato dall'atto notarile di costituzione dell'aggregazione (coerente con il testo allegato alla domanda e con l'Appendice 5). Va riportato il CUP F89J26001110007. Fissa l'avvio del cronoprogramma (mese 1). Il 09/12/2026 la tutor di Lazio Innova ha confermato che vanno trasmessi, tutti firmati digitalmente: Atto di Impegno in PDF, atto notarile di costituzione dell'aggregazione, allegato sul conto corrente e Allegato 1 – Scheda costi. Dopo la ricezione e le verifiche, su GeCoWEB viene abilitata la funzione per richiedere il primo anticipo. Il 09/12/2026 il capofila DEV4U ha condiviso con i partner i quattro documenti firmati digitalmente (Atto di Impegno, copia conforme dell'atto notarile di ATS, allegato sul conto corrente e Allegato 1 – Scheda costi), pronti per la trasmissione via PEC a Lazio Innova.",
+   "descrizione": "Atto di Impegno ricevuto da Lazio Innova via PEC il 10/11/2026 (prot. 0041094). Va firmato digitalmente dal legale rappresentante della mandataria e trasmesso a incentivi@pec.lazioinnova.it entro 45 giorni dalla ricezione, corredato dall'atto notarile di costituzione dell'aggregazione (coerente con il testo allegato alla domanda e con l'Appendice 5). Va riportato il CUP F89J26001110007. Fissa l'avvio del cronoprogramma (mese 1). Il 09/12/2026 la tutor di Lazio Innova ha confermato che vanno trasmessi, tutti firmati digitalmente: Atto di Impegno in PDF, atto notarile di costituzione dell'aggregazione, allegato sul conto corrente e Allegato 1 – Scheda costi. Dopo la ricezione e le verifiche, su GeCoWEB viene abilitata la funzione per richiedere il primo anticipo. Il 09/12/2026 il capofila DEV4U ha condiviso con i partner i quattro documenti firmati digitalmente (Atto di Impegno, copia conforme dell'atto notarile di ATS, allegato sul conto corrente e Allegato 1 – Scheda costi), pronti per la trasmissione via PEC a Lazio Innova. Prima dell'invio l'Atto di Impegno viene completato mantenendo solo le opzioni del modello applicabili al progetto (es. art. 1: «mandataria») e firmato nuovamente dal capofila.",
    "chi": "DEV4U (mandataria)",
    "stato": "in_corso"
   },
@@ -691,6 +691,11 @@
    "data": "2026-12-09",
    "titolo": "Atto di Impegno: documentazione firmata digitalmente pronta per l'invio",
    "sintesi": "Il capofila DEV4U ha condiviso i documenti da trasmettere a Lazio Innova con l'Atto di Impegno, firmati digitalmente e verificati: Atto di Impegno, copia conforme dell'atto notarile di costituzione dell'ATS, allegato sul conto corrente e Allegato 1 – Scheda costi. Segue la trasmissione via PEC a Lazio Innova."
+  },
+  {
+   "data": "2026-12-09",
+   "titolo": "Atto di Impegno: revisione delle opzioni del modello prima dell'invio",
+   "sintesi": "Prima della trasmissione a Lazio Innova, l'Atto di Impegno va completato mantenendo solo le opzioni tra parentesi quadre applicabili al progetto (ad esempio all'art. 1 la dicitura «mandataria» in luogo di «beneficiaria»). Il capofila aggiorna e firma nuovamente i file, che vengono ricondivisi per la verifica finale prima dell'invio via PEC."
   }
  ],
  "riunioni": [
