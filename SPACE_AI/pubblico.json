@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04T11:45:00+01:00",
+ "aggiornato": "2026-12-09T10:45:00+01:00",
  "fonte": "Fonti: comunicazione di concessione Lazio Innova (Det. G13392, BURL n. 81 suppl. 1 del 08/10/2026), proposta progettuale, corrispondenza di partenariato.",
  "progetto": {
   "acronimo": "SPACE.AI",
@@ -288,7 +288,7 @@
   {
    "data": "2027-01-16",
    "titolo": "Sottoscrizione Atto di Impegno",
-   "descrizione": "Atto di Impegno ricevuto dal capofila via PEC da Lazio Innova il 02/12/2026 (prot. 0044544). Va firmato digitalmente dal legale rappresentante della mandataria e trasmesso a incentivi@pec.lazioinnova.it entro 45 giorni dalla ricezione, corredato dall'atto notarile di costituzione dell'aggregazione (art. 10 dell'Avviso). Va riportato il CUP F89J26001240004. Fissa l'avvio del cronoprogramma (mese 1). Dopo la ricezione dell'Atto di Impegno si procede con l'emissione della polizza fideiussoria e con la richiesta dell'anticipo (entro il 06/01/2027).",
+   "descrizione": "Atto di Impegno ricevuto dal capofila via PEC da Lazio Innova il 02/12/2026 (prot. 0044544). Va firmato digitalmente dal legale rappresentante della mandataria e trasmesso a incentivi@pec.lazioinnova.it entro 45 giorni dalla ricezione, corredato dall'atto notarile di costituzione dell'aggregazione (art. 10 dell'Avviso). Va riportato il CUP F89J26001240004. Fissa l'avvio del cronoprogramma (mese 1). Dopo la ricezione dell'Atto di Impegno si procede con l'emissione della polizza fideiussoria e con la richiesta dell'anticipo (entro il 06/01/2027). Il 09/12/2026 la tutor di Lazio Innova ha confermato che vanno trasmessi, tutti firmati digitalmente: Atto di Impegno in PDF, atto notarile di costituzione dell'aggregazione, allegato sul conto corrente e Allegato 1 – Scheda costi. Dopo la ricezione e le verifiche, su GeCoWEB viene abilitata la funzione per richiedere il primo anticipo.",
    "chi": "IPTSAT (mandataria)",
    "stato": "in_corso"
   },
@@ -529,7 +529,12 @@
   {
    "data": "2026-12-04",
    "titolo": "Atto di Impegno: richiesta di conferma su procedura e documentazione",
-   "sintesi": "Chiesta alla tutor di Lazio Innova conferma sulla modalità di trasmissione dell'Atto di Impegno da parte dei capofila (portale o PEC) e sulla documentazione da allegare (Atto di Impegno firmato digitalmente, atto notarile dell'ATS, allegato sul conto corrente), compresa l'eventuale sottoscrizione dell'Allegato 1 – Scheda costi. In attesa di riscontro."
+   "sintesi": "Chiesta alla tutor di Lazio Innova conferma sulla modalità di trasmissione dell'Atto di Impegno da parte dei capofila (portale o PEC) e sulla documentazione da allegare (Atto di Impegno firmato digitalmente, atto notarile dell'ATS, allegato sul conto corrente), compresa l'eventuale sottoscrizione dell'Allegato 1 – Scheda costi. Riscontro ricevuto il 09/12/2026 (vedi voce successiva)."
+  },
+  {
+   "data": "2026-12-09",
+   "titolo": "Atto di Impegno: documentazione confermata dalla tutor",
+   "sintesi": "In un colloquio telefonico la tutor di Lazio Innova ha confermato i documenti da trasmettere con l'Atto di Impegno, tutti firmati digitalmente: Atto di Impegno in PDF, atto notarile di costituzione dell'aggregazione, allegato sul conto corrente e Allegato 1 – Scheda costi. Dopo la ricezione e le verifiche di Lazio Innova, su GeCoWEB viene abilitata la funzione per richiedere il primo anticipo; l'invio va fatto il prima possibile."
   }
  ],
  "riunioni": [

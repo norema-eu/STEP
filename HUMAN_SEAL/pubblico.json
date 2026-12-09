@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07T12:45:00+01:00",
+ "aggiornato": "2026-12-09T10:45:00+01:00",
  "fonte": "Fonti: comunicazione di concessione Lazio Innova (prot. LISPA 0033570 del 24/09/2026), Det. G12471 del 15/09/2026 (BURL n. 75 del 17/09/2026, Allegati A e B), formulario/proposta progettuale definitiva (18/07/2025), piano costi approvato da GeCoWEB Plus (estrazione 22/10/2026), corrispondenza di partenariato e PEC (luglio 2025 – ottobre 2026).",
  "progetto": {
   "acronimo": "HS – HumanSeal",
@@ -346,7 +346,7 @@
   {
    "data": "2026-12-25",
    "titolo": "Sottoscrizione Atto di Impegno",
-   "descrizione": "Atto di Impegno ricevuto da Lazio Innova via PEC il 10/11/2026 (prot. 0041094). Va firmato digitalmente dal legale rappresentante della mandataria e trasmesso a incentivi@pec.lazioinnova.it entro 45 giorni dalla ricezione, corredato dall'atto notarile di costituzione dell'aggregazione (coerente con il testo allegato alla domanda e con l'Appendice 5). Va riportato il CUP F89J26001110007. Fissa l'avvio del cronoprogramma (mese 1).",
+   "descrizione": "Atto di Impegno ricevuto da Lazio Innova via PEC il 10/11/2026 (prot. 0041094). Va firmato digitalmente dal legale rappresentante della mandataria e trasmesso a incentivi@pec.lazioinnova.it entro 45 giorni dalla ricezione, corredato dall'atto notarile di costituzione dell'aggregazione (coerente con il testo allegato alla domanda e con l'Appendice 5). Va riportato il CUP F89J26001110007. Fissa l'avvio del cronoprogramma (mese 1). Il 09/12/2026 la tutor di Lazio Innova ha confermato che vanno trasmessi, tutti firmati digitalmente: Atto di Impegno in PDF, atto notarile di costituzione dell'aggregazione, allegato sul conto corrente e Allegato 1 – Scheda costi. Dopo la ricezione e le verifiche, su GeCoWEB viene abilitata la funzione per richiedere il primo anticipo.",
    "chi": "DEV4U (mandataria)",
    "stato": "in_corso"
   },
@@ -670,12 +670,17 @@
   {
    "data": "2026-12-04",
    "titolo": "Atto di Impegno: richiesta di conferma su procedura e documentazione",
-   "sintesi": "Chiesta alla tutor di Lazio Innova conferma sulla modalità di trasmissione dell'Atto di Impegno da parte dei capofila (portale o PEC) e sulla documentazione da allegare (Atto di Impegno firmato digitalmente, atto notarile dell'ATS, allegato sul conto corrente), compresa l'eventuale sottoscrizione dell'Allegato 1 – Scheda costi. In attesa di riscontro."
+   "sintesi": "Chiesta alla tutor di Lazio Innova conferma sulla modalità di trasmissione dell'Atto di Impegno da parte dei capofila (portale o PEC) e sulla documentazione da allegare (Atto di Impegno firmato digitalmente, atto notarile dell'ATS, allegato sul conto corrente), compresa l'eventuale sottoscrizione dell'Allegato 1 – Scheda costi. Riscontro ricevuto il 09/12/2026 (vedi voce successiva)."
   },
   {
    "data": "2026-12-04",
    "titolo": "Quote dei partner per il costo dell'atto costitutivo dell'ATS",
    "sintesi": "Il capofila, che ha anticipato l'intero compenso del notaio, riepiloga lo stato dei versamenti delle quote secondo il prospetto di ripartizione: la quota di Main Project risulta già versata; restano da versare a DEV4U le quote di Olympos Hub (€ 289,91), NOREMA (€ 313,65) e Microsis (€ 294,90). Il 07/12/2026 Olympos Hub ha comunicato di aver effettuato il bonifico della propria quota."
+  },
+  {
+   "data": "2026-12-09",
+   "titolo": "Atto di Impegno: documentazione confermata dalla tutor",
+   "sintesi": "In un colloquio telefonico la tutor di Lazio Innova ha confermato i documenti da trasmettere con l'Atto di Impegno, tutti firmati digitalmente: Atto di Impegno in PDF, atto notarile di costituzione dell'aggregazione, allegato sul conto corrente e Allegato 1 – Scheda costi. Dopo la ricezione e le verifiche di Lazio Innova, su GeCoWEB viene abilitata la funzione per richiedere il primo anticipo; l'invio va fatto il prima possibile."
   }
  ],
  "riunioni": [

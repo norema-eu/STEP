@@ -40,7 +40,25 @@
         "Chiesto se l'Allegato 1 (Scheda costi) debba essere sottoscritto e allegato in questa fase."
       ],
       "azioni": [
-        "In attesa del riscontro della tutor."
+        "Riscontro ricevuto con il colloquio telefonico del 09/12/2026."
+      ]
+    },
+    {
+      "data": "2026-12-09",
+      "progetti": [
+        "SPACE_AI",
+        "PRONTI_VIA",
+        "HUMAN_SEAL"
+      ],
+      "canale": "Telefono",
+      "con": "NOREMA",
+      "punti": [
+        "Documenti da trasmettere con l'Atto di Impegno: Atto di Impegno in PDF, atto notarile di costituzione dell'aggregazione, allegato sul conto corrente, Allegato 1 – Scheda costi.",
+        "Tutti e quattro i documenti vanno sottoscritti con firma digitale.",
+        "Dopo la ricezione e le verifiche, Lazio Innova abilita su GeCoWEB la funzione per richiedere il primo anticipo."
+      ],
+      "azioni": [
+        "I capofila trasmettono la documentazione il prima possibile."
       ]
     }
   ]
