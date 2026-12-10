@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-10T09:45:00+01:00",
+  "aggiornato": "2026-12-10T16:45:00+01:00",
   "fonte": "Fonti: comunicazione di concessione Lazio Innova (prot. LISPA 0033570 del 24/09/2026), Det. G12471 del 15/09/2026 (BURL n. 75 del 17/09/2026, Allegati A e B), formulario/proposta progettuale definitiva (18/07/2025), piano costi approvato da GeCoWEB Plus (estrazione 22/10/2026), corrispondenza di partenariato e PEC (luglio 2025 – ottobre 2026).",
   "progetto": {
     "acronimo": "HS – HumanSeal",
@@ -387,7 +387,8 @@
       "titolo": "Obblighi di pubblicità",
       "descrizione": "Entro 3 mesi dall'invio dell'Atto di Impegno: descrizione del progetto con i loghi dei finanziatori sul sito di ciascun beneficiario e poster A3 nella sede in cui si svolge il progetto (art. 4 Atto di Impegno). Data indicativa, da ricalcolare sulla data effettiva di invio dell'Atto.",
       "chi": "Tutti i partner",
-      "stato": "da_avviare"
+      "stato": "da_avviare",
+      "nota_interna": "10/12: L. Ciampi ha predisposto per Claudia i testi dei poster dei tre progetti (titolo, partner, CUP, diciture FESR) con i kit loghi, e la bozza di promemoria ai partner sugli obblighi di trasparenza (art. 3 lett. i Atto di Impegno: pagina web e poster A3 entro 3 mesi dall'invio dell'Atto). Promemoria non ancora inviato ai partner."
     },
     {
       "data": "2026-12-16",
@@ -776,6 +777,12 @@
       "titolo": "Atto di Impegno corretto e aggiornamento sulla polizza fideiussoria",
       "sintesi": "Il capofila DEV4U ha ricondiviso l'Atto di Impegno corretto (opzioni del modello applicabili al progetto) e firmato digitalmente, per la verifica prima della trasmissione via PEC. Sulla polizza fideiussoria segnala che la ricerca autonoma di una compagnia non ha avuto esito e propone di valutare la coobbligazione di altri partner; prosegue il contatto avviato tramite Main Project, in vista del termine del 16/12/2026.",
       "nota_interna": "Email di M. Patitucci (cc D. Berardi) a step@ del 10/12 alle 09:30, risposta alla richiesta di correzione di L. Ciampi del 09/12 17:54. Allegato: ADI_DEV4U_S.R.L.S._signed.pdf. Da fare: verificare l'ADI corretto (tutte le parentesi quadre risolte), poi il capofila trasmette via PEC a incentivi@pec.lazioinnova.it con ATS, allegato c/c e Scheda costi e gira la PEC a step@. Archiviare il file nella cartella del progetto."
+    },
+    {
+      "data": "2026-12-10",
+      "titolo": "Lazio Innova: indicazioni generali per la gestione e la rendicontazione",
+      "sintesi": "Il Servizio Tutoraggio di Lazio Innova ha trasmesso ai beneficiari dell'Avviso STEP, a seguito del webinar del 21/10/2026, un documento di indicazioni generali e chiarimenti operativi su impiego e rendicontazione del personale, variazioni dei Piani di Sviluppo, ammissibilità delle spese e adempimenti di attuazione. Le indicazioni vanno lette insieme all'Avviso e all'Atto di Impegno, che restano prevalenti.",
+      "nota_interna": "Email del Servizio Tutoraggio (S. D'Ubaldi, cc I. Spinuso) del 10/12 alle 16:31, inoltrata da M. Patitucci (DEV4U) a step@ alle 16:36. Allegato: «STEP_ INDICAZIONI 10_12_2026.xlsx», da archiviare nei documenti comuni e da tenere presente per timesheet e costo del personale."
     }
   ],
   "riunioni": [
