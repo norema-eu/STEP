@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-10T16:45:00+01:00",
+  "aggiornato": "2026-12-11T14:45:00+01:00",
   "fonte": "Fonti: comunicazione di concessione Lazio Innova (Det. G13392, BURL n. 81 suppl. 1 del 08/10/2026), proposta progettuale, corrispondenza di partenariato.",
   "progetto": {
     "acronimo": "SPACE.AI",
@@ -267,9 +267,10 @@
     {
       "data": "2027-01-06",
       "titolo": "Polizza fideiussoria per l'anticipo (con la richiesta di anticipo)",
-      "descrizione": "Come da Avviso (art. 9 e Appendice 1, «Fideiussione») e manuale GeCoWEB: la polizza va presentata con la richiesta di anticipo, entro 90 giorni dalla Data di Concessione (08/10/2026), quindi entro il 06/01/2027. Importo garantito: 44% del contributo concesso, cioè l'anticipo del 40% (€ 181.988,93) maggiorato del 10%, per € 200.187,82. Durata: fino alla conclusione del progetto più 12 mesi, quindi almeno fino al 08/10/2029, con proroga automatica annuale fino allo svincolo di Lazio Innova. Contraente: il capofila, per tutto il partenariato. Schema precompilato inviato al capofila il 20/10. Il 03/11 il capofila ha condiviso la bozza di polizza redatta dall'assicuratore sullo schema di Lazio Innova: premio complessivo di € 4.832 per i 2 anni di validità, ripartito tra i partner come previsto dalla bozza di ATS (art. 5-bis). Il 05/11 il capofila ha trasmesso la bozza corretta (refusi del facsimile e durata fino all'08/10/2029) e il 16/11 una bozza ulteriormente rivista dall'assicuratore. Da finalizzare dopo l'ATS e l'Atto di Impegno; all'emissione serve un coobbligato (amministratore/legale rappresentante). Il 25/11/2026 il capofila ha condiviso la versione definitiva della polizza predisposta dall'agenzia, con la scheda del coobbligato già verificata. Il 30/11/2026 il testo è stato verificato come corretto; l'emissione è prevista appena ricevuto l'Atto di Impegno da Lazio Innova (tempi dell'agenzia: almeno un paio di giorni).",
+      "descrizione": "Come da Avviso (art. 9 e Appendice 1, «Fideiussione») e manuale GeCoWEB: la polizza va presentata con la richiesta di anticipo, entro 90 giorni dalla Data di Concessione (08/10/2026), quindi entro il 06/01/2027. Importo garantito: 44% del contributo concesso, cioè l'anticipo del 40% (€ 181.988,93) maggiorato del 10%, per € 200.187,82. Durata: fino alla conclusione del progetto più 12 mesi, quindi almeno fino al 08/10/2029, con proroga automatica annuale fino allo svincolo di Lazio Innova. Contraente: il capofila, per tutto il partenariato. Schema precompilato inviato al capofila il 20/10. Il 03/11 il capofila ha condiviso la bozza di polizza redatta dall'assicuratore sullo schema di Lazio Innova: premio complessivo di € 4.832 per i 2 anni di validità, ripartito tra i partner come previsto dalla bozza di ATS (art. 5-bis). Il 05/11 il capofila ha trasmesso la bozza corretta (refusi del facsimile e durata fino all'08/10/2029) e il 16/11 una bozza ulteriormente rivista dall'assicuratore. Da finalizzare dopo l'ATS e l'Atto di Impegno; all'emissione serve un coobbligato (amministratore/legale rappresentante). Il 25/11/2026 il capofila ha condiviso la versione definitiva della polizza predisposta dall'agenzia, con la scheda del coobbligato già verificata. Il 30/11/2026 il testo è stato verificato come corretto; l'emissione è prevista appena ricevuto l'Atto di Impegno da Lazio Innova (tempi dell'agenzia: almeno un paio di giorni). L'11/12/2026 sono state segnalate al capofila alcune correzioni da apportare alla versione finale prima della firma (data della Determina G13392, codice fiscale della compagnia, importo dell'anticipo e durata indicati nel frontespizio, numero di domanda e refusi).",
       "chi": "IPTSAT (capofila)",
-      "stato": "in_corso"
+      "stato": "in_corso",
+      "nota_interna": "11/12 14:07 e 14:15: C. Mirabella a T. Di Silvio (IPTSAT), cc Claudia e L. Ciampi. Rilievi: 1) frontespizio, Determina G13392 indicata «del 23/11/2026» anziché 02/10/2026; 2) atto X005 pag. 2, codice fiscale di Assicurazioni Generali S.p.A. anziché di Generali Italia S.p.A. (00409920584); 3) art. 5 «DALDAL»; anticipo indicato in € 200.187,82 (importo garantito) anziché € 181.988,93; dicitura «anni 3 mesi 36 … fino al 08/10/2028» incoerente (la validità minima richiesta è fino al 08/10/2029); numero domanda da scrivere A0896-2025-095582 e P.IVA 01882071002; refusi vari. Chiesta al capofila conferma dell'indirizzo del coobbligato, cambiato rispetto alla versione precedente. Riscontro del capofila non ancora ricevuto."
     },
     {
       "data": "2027-01-06",
@@ -589,6 +590,12 @@
       "titolo": "Lazio Innova: indicazioni generali per la gestione e la rendicontazione",
       "sintesi": "Il Servizio Tutoraggio di Lazio Innova ha trasmesso ai beneficiari dell'Avviso STEP, a seguito del webinar del 21/10/2026, un documento di indicazioni generali e chiarimenti operativi su impiego e rendicontazione del personale, variazioni dei Piani di Sviluppo, ammissibilità delle spese e adempimenti di attuazione. Le indicazioni vanno lette insieme all'Avviso e all'Atto di Impegno, che restano prevalenti.",
       "nota_interna": "Circolare del Servizio Tutoraggio (10/12, 16:31) ricevuta a step@ tramite inoltro di DEV4U (HS); il capofila IPTSAT dovrebbe averla ricevuta direttamente. Allegato «STEP_ INDICAZIONI 10_12_2026.xlsx» da archiviare nei documenti comuni."
+    },
+    {
+      "data": "2026-12-11",
+      "titolo": "Polizza fideiussoria: correzioni alla versione finale prima della firma",
+      "sintesi": "Sulla versione finale della polizza fideiussoria predisposta dall'agenzia sono state condivise con il capofila IPTSAT alcune correzioni da apportare prima della firma: data della Determina di concessione G13392 (02/10/2026), codice fiscale della compagnia, importo dell'anticipo e durata indicati nel frontespizio, formato del numero di domanda e alcuni refusi.",
+      "nota_interna": "Email di C. Mirabella a T. Di Silvio (IPTSAT), cc Claudia e L. Ciampi, dell'11/12 alle 14:07 e 14:15 (in risposta alla mail IPTSAT del 03/12 «polizza SPACE AI - versione finale per emissione»). Dettaglio nella scadenza «Polizza fideiussoria per l'anticipo»."
     }
   ],
   "riunioni": [
