@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T15:45:00+01:00",
+ "aggiornato": "2026-12-11T16:45:00+01:00",
  "fonte": "Fonti: Det. G13392 del 02/10/2026 (BURL n. 81 suppl. 1 del 08/10/2026, Allegati A e B); comunicazione di concessione Lazio Innova (prot. LISPA 0036564 del 14/10/2026); piano costi approvato GeCoWEB Plus (dettaglio del 22/10/2026); formulario presentato (proposta progettuale) e bozza del contratto di aggregazione allegata alla domanda; corrispondenza di partenariato (email Outlook dal 15/07/2025 al 26/10/2026).",
  "progetto": {
   "acronimo": "PRONTI VIA",
@@ -274,9 +274,9 @@
   {
    "data": "2027-01-16",
    "titolo": "Sottoscrizione Atto di Impegno",
-   "descrizione": "Atto di Impegno ricevuto dal capofila via PEC da Lazio Innova il 02/12/2026 (prot. 0044548), con la scheda di progetto e il modulo del conto corrente. Va firmato digitalmente dal legale rappresentante della mandataria e trasmesso a incentivi@pec.lazioinnova.it entro 45 giorni dalla ricezione, corredato dall'atto notarile di costituzione dell'aggregazione e dal modulo del conto corrente compilato e firmato (art. 10 dell'Avviso). Va riportato il CUP F89J26001200004. Fissa l'avvio del cronoprogramma (mese 1). Segue l'emissione della polizza fideiussoria e la richiesta dell'anticipo (entro il 06/01/2027). Il 09/12/2026 la tutor di Lazio Innova ha confermato che vanno trasmessi, tutti firmati digitalmente: Atto di Impegno in PDF, atto notarile di costituzione dell'aggregazione, allegato sul conto corrente e Allegato 1 – Scheda costi. Dopo la ricezione e le verifiche, su GeCoWEB viene abilitata la funzione per richiedere il primo anticipo.",
+   "descrizione": "Atto di Impegno ricevuto dal capofila via PEC da Lazio Innova il 02/12/2026 (prot. 0044548), con la scheda di progetto e il modulo del conto corrente. Va firmato digitalmente dal legale rappresentante della mandataria e trasmesso a incentivi@pec.lazioinnova.it entro 45 giorni dalla ricezione, corredato dall'atto notarile di costituzione dell'aggregazione e dal modulo del conto corrente compilato e firmato (art. 10 dell'Avviso). Va riportato il CUP F89J26001200004. Fissa l'avvio del cronoprogramma (mese 1). Segue l'emissione della polizza fideiussoria e la richiesta dell'anticipo (entro il 06/01/2027). Il 09/12/2026 la tutor di Lazio Innova ha confermato che vanno trasmessi, tutti firmati digitalmente: Atto di Impegno in PDF, atto notarile di costituzione dell'aggregazione, allegato sul conto corrente e Allegato 1 – Scheda costi. Dopo la ricezione e le verifiche, su GeCoWEB viene abilitata la funzione per richiedere il primo anticipo. L'11/12/2026 il capofila RO Technology ha trasmesso via PEC a Lazio Innova la documentazione in riscontro alla nota prot. 0044548 del 02/12/2026.",
    "chi": "RO Technology (mandataria)",
-   "stato": "in_corso"
+   "stato": "completato"
   },
   {
    "data": "2028-10-08",
@@ -591,6 +591,11 @@
    "data": "2026-12-11",
    "titolo": "Polizza fideiussoria: preventivo trasmesso al capofila",
    "sintesi": "Come concordato telefonicamente, è stato trasmesso al capofila RO Technology il preventivo per la polizza fideiussoria dell'anticipo del progetto. Il capofila lo sta valutando internamente e darà riscontro."
+  },
+  {
+   "data": "2026-12-11",
+   "titolo": "Atto di Impegno trasmesso a Lazio Innova",
+   "sintesi": "Il capofila RO Technology ha trasmesso via PEC a Lazio Innova la documentazione in riscontro alla nota prot. 0044548 del 02/12/2026 (Atto di Impegno). Dopo le verifiche, su GeCoWEB viene abilitata la richiesta del primo anticipo."
   }
  ],
  "riunioni": [
@@ -646,7 +651,7 @@
    "categoria": "Documenti di progetto",
    "stato": "in_corso",
    "data": "2026-12-02",
-   "nota": "ricevuto dal capofila via PEC il 02/12/2026 (prot. 0044548); da firmare e trasmettere entro 45 giorni con l'atto notarile dell'ATS e il modulo del conto corrente"
+   "nota": "ricevuto dal capofila via PEC il 02/12/2026 (prot. 0044548); documentazione trasmessa dal capofila a Lazio Innova via PEC l'11/12/2026"
   }
  ],
  "lazio_innova": {
