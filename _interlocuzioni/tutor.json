@@ -60,6 +60,21 @@
       "azioni": [
         "I capofila trasmettono la documentazione il prima possibile."
       ]
+    },
+    {
+      "data": "2026-12-11",
+      "progetti": [
+        "HUMAN_SEAL"
+      ],
+      "canale": "Email",
+      "con": "Lucia Ciampi (NOREMA)",
+      "punti": [
+        "Comunicata la trasmissione via PEC, da parte del capofila DEV4U, dell'Atto di Impegno e dei documenti allegati.",
+        "Chiesta conferma della possibilità di finalizzare la polizza fideiussoria lunedì 14/12/2026, non essendo possibile completarla entro l'11/12."
+      ],
+      "azioni": [
+        "In attesa di riscontro della tutor."
+      ]
     }
   ]
 }

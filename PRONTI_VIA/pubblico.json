@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T16:45:00+01:00",
+ "aggiornato": "2026-12-11T15:45:00+01:00",
  "fonte": "Fonti: Det. G13392 del 02/10/2026 (BURL n. 81 suppl. 1 del 08/10/2026, Allegati A e B); comunicazione di concessione Lazio Innova (prot. LISPA 0036564 del 14/10/2026); piano costi approvato GeCoWEB Plus (dettaglio del 22/10/2026); formulario presentato (proposta progettuale) e bozza del contratto di aggregazione allegata alla domanda; corrispondenza di partenariato (email Outlook dal 15/07/2025 al 26/10/2026).",
  "progetto": {
   "acronimo": "PRONTI VIA",
@@ -339,7 +339,7 @@
   {
    "data": null,
    "titolo": "Polizza fideiussoria da predisporre",
-   "descrizione": "Preventivo della polizza per l'anticipo richiesto il 16/11/2026 a un'agenzia assicurativa, che per la trattativa chiede l'Avviso, l'Atto di Impegno e l'atto costitutivo dell'ATS (stipulato il 23/11/2026). L'Atto di Impegno del progetto non è ancora pervenuto. Il 27/11/2026 è stata trasmessa all'agenzia la documentazione richiesta (Avviso, Atto di Impegno, copia dell'ATS); seguirà la documentazione sottoscritta appena disponibile.",
+   "descrizione": "Preventivo della polizza per l'anticipo richiesto il 16/11/2026 a un'agenzia assicurativa, che per la trattativa chiede l'Avviso, l'Atto di Impegno e l'atto costitutivo dell'ATS (stipulato il 23/11/2026). L'Atto di Impegno del progetto non è ancora pervenuto. Il 27/11/2026 è stata trasmessa all'agenzia la documentazione richiesta (Avviso, Atto di Impegno, copia dell'ATS); seguirà la documentazione sottoscritta appena disponibile. L'11/12/2026 il preventivo della polizza è stato trasmesso al capofila RO Technology, che lo sta valutando internamente.",
    "livello": "media",
    "stato": "aperta"
   },
@@ -586,6 +586,11 @@
    "data": "2026-12-10",
    "titolo": "Lazio Innova: indicazioni generali per la gestione e la rendicontazione",
    "sintesi": "Il Servizio Tutoraggio di Lazio Innova ha trasmesso ai beneficiari dell'Avviso STEP, a seguito del webinar del 21/10/2026, un documento di indicazioni generali e chiarimenti operativi su impiego e rendicontazione del personale, variazioni dei Piani di Sviluppo, ammissibilità delle spese e adempimenti di attuazione. Le indicazioni vanno lette insieme all'Avviso e all'Atto di Impegno, che restano prevalenti."
+  },
+  {
+   "data": "2026-12-11",
+   "titolo": "Polizza fideiussoria: preventivo trasmesso al capofila",
+   "sintesi": "Come concordato telefonicamente, è stato trasmesso al capofila RO Technology il preventivo per la polizza fideiussoria dell'anticipo del progetto. Il capofila lo sta valutando internamente e darà riscontro."
   }
  ],
  "riunioni": [
