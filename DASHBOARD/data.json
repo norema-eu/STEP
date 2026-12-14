@@ -17,6 +17,21 @@
    "sintesi": "HumanSeal sviluppa una piattaforma per l'analisi dell'autenticità dei testi digitali e la certificazione della loro origine umana, distinguendo i testi scritti da persone da quelli generati da modelli di intelligenza artificiale. Il sistema combina NLP, AI explainable, fingerprinting stilistico e segnali semantici in un punteggio di \"umanità\" (HumanSeal Index), con API, dashboard web, certificazione on-chain e integrazione nei flussi documentali della PA (SPID, firma digitale, eIDAS). Il progetto porta la tecnologia da TRL 3 a TRL 7 con validazione in contesti reali (PA, redazioni, enti di formazione).",
    "periodo": "Durata 24 mesi dalla Data di Concessione (17/09/2026, pubblicazione sul BURL della Det. G12471): progetto concluso e saldo richiesto entro il 17/09/2028 (art. 3 Atto di Impegno).",
    "tema": "arancione",
+   "comunicazione": {
+    "nome": "HUMANSEAL",
+    "slogan": "La certificazione europea dell'origine umana dei testi digitali",
+    "partner": [
+     "DEV4U (capofila)",
+     "NOREMA",
+     "Sapienza Università di Roma – Dipartimento SBAI",
+     "Microsis",
+     "Main Project",
+     "Olympos Hub"
+    ],
+    "dicitura_cofinanziamento": "Progetto cofinanziato dall'Unione europea – Programma Regionale FESR Lazio 2021-2027",
+    "dicitura_avviso": "Avviso pubblico STEP Lazio – Sostegno allo sviluppo e alla fabbricazione delle tecnologie critiche (Det. G08307 del 30/06/2025)",
+    "fonte": "COMUNICAZIONE/Comunicazione STEP.docx; obblighi: Atto di Impegno art. 3 (artt. 49-50 e All. IX Reg. UE 2021/1060)"
+   },
    "slug": "HUMAN_SEAL",
    "budget": {
     "costo_ammesso": 528156.0,
@@ -476,6 +491,18 @@
    "sintesi": "PRONTI VIA realizza una piattaforma digitale integrata per il monitoraggio ambientale e socio-istituzionale nei territori del Lazio: raccoglie e integra dati da reti di sensori IoT ambientali, contenuti non strutturati da social media e documentazione amministrativa, analizzandoli con tecniche di intelligenza artificiale (NLP, analisi semantica e predittiva) per rendere le Valutazioni di Impatto Ambientale più accurate e tempestive. Il progetto, articolato in 6 WP, porta la tecnologia da TRL 3 a TRL 7 con validazione in due aree pilota del Lazio insieme agli enti locali.",
    "periodo": "Durata 24 mesi. L'atto di concessione sarà emesso dalla Regione dopo le verifiche antimafia; il cronoprogramma diventa operativo con la firma dell'Atto di Impegno.",
    "tema": "verde",
+   "comunicazione": {
+    "nome": "PRONTI VIA",
+    "slogan": "Una piattaforma digitale per valutazioni di impatto ambientale più rapide, trasparenti e basate su dati certi",
+    "partner": [
+     "Ro Technology (capofila)",
+     "NOREMA",
+     "Sapienza Università di Roma – Dipartimento SBAI"
+    ],
+    "dicitura_cofinanziamento": "Progetto cofinanziato dall'Unione europea – Programma Regionale FESR Lazio 2021-2027",
+    "dicitura_avviso": "Avviso pubblico STEP Lazio – Sostegno allo sviluppo e alla fabbricazione delle tecnologie critiche (Det. G08307 del 30/06/2025)",
+    "fonte": "COMUNICAZIONE/Comunicazione STEP.docx; obblighi: Atto di Impegno art. 3 (artt. 49-50 e All. IX Reg. UE 2021/1060)"
+   },
    "slug": "PRONTI_VIA",
    "budget": {
     "costo_ammesso": 667174.8,
@@ -794,6 +821,19 @@
    "sintesi": "SPACE.AI sviluppa un modello di intelligenza artificiale multimodale (tokenizzatori, pretraining di un foundation model encoder-decoder e generazione cross-modale \"Thinking-in-Modalities\") per elaborare e generare dati satellitari di Osservazione della Terra. Il progetto porta la tecnologia da TRL 3 a TRL 7, con validazione su casi d'uso reali (agricoltura, mappatura urbana, rischio) e rilascio di una piattaforma SaaS operativa.",
    "periodo": "Durata 24 mesi. L'atto di concessione sarà emesso dalla Regione dopo le verifiche antimafia; il cronoprogramma diventa operativo con la firma dell'Atto di Impegno.",
    "tema": "blu",
+   "comunicazione": {
+    "nome": "SPACE.AI",
+    "slogan": "Intelligenza artificiale generativa per l'osservazione della Terra",
+    "partner": [
+     "IPTSAT (capofila)",
+     "ReadyLab",
+     "NOREMA",
+     "Sapienza Università di Roma – Dipartimento SBAI"
+    ],
+    "dicitura_cofinanziamento": "Progetto cofinanziato dall'Unione europea – Programma Regionale FESR Lazio 2021-2027",
+    "dicitura_avviso": "Avviso pubblico STEP Lazio – Sostegno allo sviluppo e alla fabbricazione delle tecnologie critiche (Det. G08307 del 30/06/2025)",
+    "fonte": "COMUNICAZIONE/Comunicazione STEP.docx; obblighi: Atto di Impegno art. 3 (artt. 49-50 e All. IX Reg. UE 2021/1060)"
+   },
    "slug": "SPACE_AI",
    "budget": {
     "costo_ammesso": 770990.4,

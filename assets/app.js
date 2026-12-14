@@ -40,6 +40,16 @@
       `<span class="chip">Capofila <b>${esc(P.capofila)}</b></span>`,
       P.punteggio ? `<span class="chip">Punteggio <b>${esc(P.punteggio)}</b></span>` : ""
     ].join("");
+    // Comunicazione FESR: titolo divulgativo, dicitura di cofinanziamento, riferimento all'Avviso, partner e CUP
+    const COM = P.comunicazione || {};
+    if ($("#slogan")) $("#slogan").textContent = COM.slogan || "";
+    if ($("#cofin")) $("#cofin").textContent = [COM.dicitura_cofinanziamento, COM.dicitura_avviso].filter(Boolean).join(" · ");
+    if ($("#fund")) $("#fund").innerHTML = `<div class="wrap"><img src="../assets/fascia-loghi-istituzionali.svg" alt="Coesione Italia 21-27 Lazio · Cofinanziato dall'Unione europea · Repubblica Italiana · Regione Lazio">
+      <p><b>${esc(COM.nome || P.acronimo)}</b>${COM.slogan ? " – " + esc(COM.slogan) : ""}</p>
+      ${COM.partner ? `<p>Partner: ${COM.partner.map(esc).join(" · ")}</p>` : ""}
+      <p class="f-cup">CUP ${esc(P.cup || "—")}</p>
+      ${COM.dicitura_avviso ? `<p>${esc(COM.dicitura_avviso)}</p>` : ""}
+      ${COM.dicitura_cofinanziamento ? `<p>${esc(COM.dicitura_cofinanziamento)}</p>` : ""}</div>`;
     if ($("#cup")) $("#cup").textContent = P.cup || "—";
     if ($("#cup-copy")) $("#cup-copy").addEventListener("click", async () => {
       try { await navigator.clipboard.writeText(P.cup); $("#cup-copy").textContent = "Copiato"; setTimeout(() => ($("#cup-copy").textContent = "Copia"), 1500); } catch (e) {}
