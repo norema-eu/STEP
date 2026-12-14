@@ -1,0 +1,89 @@
+{
+ "titolo": "Documenti dell'Avviso STEP Lazio",
+ "documenti": [
+  {
+   "gruppo": "Avviso e atti",
+   "nome": "Determina G08307 del 30/06/2025 – approvazione dell'Avviso",
+   "file": "Determina_G08307_30-06-2025.pdf",
+   "nota": "BURL n. 52, Suppl. 1, del 01/07/2025",
+   "kb": 113
+  },
+  {
+   "gruppo": "Avviso e atti",
+   "nome": "Avviso pubblico STEP Lazio",
+   "file": "Avviso_STEP_Lazio.pdf",
+   "nota": "testo dell'Avviso con le appendici",
+   "kb": 4348
+  },
+  {
+   "gruppo": "Avviso e atti",
+   "nome": "Modulistica e istruzioni",
+   "file": "Modulistica_e_istruzioni.pdf",
+   "nota": "modelli di domanda, Atto di Impegno e rendicontazione",
+   "kb": 4192
+  },
+  {
+   "gruppo": "Avviso e atti",
+   "nome": "FAQ del 18 luglio 2025",
+   "file": "FAQ_18-07-2025.pdf",
+   "nota": "risposte di Lazio Innova ai quesiti",
+   "kb": 549
+  },
+  {
+   "gruppo": "Graduatorie",
+   "nome": "Det. G12471 del 15/09/2026 – progetti ammessi (BURL n. 75 del 17/09/2026)",
+   "file": "Det_G12471_15-09-2026_BURL75.pdf",
+   "nota": "elenco con HS – HumanSeal",
+   "kb": 229
+  },
+  {
+   "gruppo": "Graduatorie",
+   "nome": "Det. G13392 del 02/10/2026 – 5° elenco (BURL n. 81, Suppl. 1, dell'08/10/2026)",
+   "file": "Det_G13392_02-10-2026_BURL81.pdf",
+   "nota": "elenco con SPACE.AI e PRONTI VIA",
+   "kb": 327
+  },
+  {
+   "gruppo": "Rendicontazione",
+   "nome": "Uso di GeCoWEB Plus e documenti di rendicontazione",
+   "file": "Uso_GeCoWEB_Plus_rendicontazione.pdf",
+   "nota": "manuale Lazio Innova del 24/06/2025",
+   "kb": 2086
+  },
+  {
+   "gruppo": "Rendicontazione",
+   "nome": "Manuale rendicontazione STEP Lazio",
+   "file": "Manuale_rendicontazione_STEP_Lazio.pdf",
+   "nota": "guida operativa a cura di NOREMA",
+   "kb": 1841
+  },
+  {
+   "gruppo": "Modelli di rendicontazione",
+   "nome": "Modello 11 – Timesheet",
+   "file": "Modello_11_Timesheet.docx",
+   "nota": "",
+   "kb": 34
+  },
+  {
+   "gruppo": "Modelli di rendicontazione",
+   "nome": "Prospetto per il calcolo del costo del personale dipendente",
+   "file": "Prospetto_costo_personale_dipendente.xlsx",
+   "nota": "",
+   "kb": 1327
+  },
+  {
+   "gruppo": "Modelli di rendicontazione",
+   "nome": "Prospetto di calcolo degli ammortamenti",
+   "file": "Prospetto_calcolo_ammortamenti.xlsx",
+   "nota": "",
+   "kb": 1323
+  },
+  {
+   "gruppo": "Modelli di rendicontazione",
+   "nome": "Format per la richiesta di variazione",
+   "file": "Format_richiesta_variazione.xlsx",
+   "nota": "",
+   "kb": 106
+  }
+ ]
+}

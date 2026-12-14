@@ -283,6 +283,15 @@
       draw();
     })();
 
+    // Documenti dell'Avviso (comuni ai tre progetti, cartella AVVISO)
+    fetch("../AVVISO/documenti.json", { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).then((A) => {
+      const box = $("#avviso-docs"); if (!box) return;
+      if (!A || !(A.documenti || []).length) { $("#avviso-card").remove(); return; }
+      const ext = (f) => f.split(".").pop().toUpperCase(), size = (kb) => (kb >= 1024 ? (kb / 1024).toFixed(1).replace(".", ",") + " MB" : kb + " KB");
+      box.innerHTML = [...new Set(A.documenti.map((d) => d.gruppo))].map((g) => `<div class="avv-g"><h4>${esc(g)}</h4><ul>` +
+        A.documenti.filter((d) => d.gruppo === g).map((d) => `<li><a href="../AVVISO/${encodeURIComponent(d.file)}" ${/\.pdf$/i.test(d.file) ? 'target="_blank" rel="noopener"' : "download"}>${esc(d.nome)}</a><small>${ext(d.file)} · ${size(d.kb)}${d.nota ? " · " + esc(d.nota) : ""}</small></li>`).join("") + `</ul></div>`).join("");
+    }).catch(() => $("#avviso-card")?.remove());
+
     // Scadenze
     // dalla più recente alla più vecchia; le scadenze ancora senza data (da definire) in cima
     const sc = (D.scadenze || []).slice().sort((a, b) => (b.data || "9999").localeCompare(a.data || "9999"));

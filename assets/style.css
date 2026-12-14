@@ -285,3 +285,14 @@ footer .credit .wrap{display:flex;align-items:center;justify-content:center;gap:
 .dlv td.tp{font-size:12.5px;color:var(--muted)}
 .dlv small{display:block;font-size:11.5px;color:var(--muted)}
 #dlv-src{font-size:12.5px;color:var(--muted);margin-top:8px}
+
+/* Documenti dell'Avviso in Panoramica */
+.avv-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:8px}
+.avv-g h4{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--navy)}
+.avv-g ul{list-style:none;margin:0;padding:0}
+.avv-g li{padding:6px 0;border-bottom:1px solid var(--g1);font-size:13.5px}
+.avv-g li:last-child{border-bottom:0}
+.avv-g a{text-decoration:none;font-weight:500}
+.avv-g small{display:block;font-size:11.5px;color:var(--muted);margin-top:2px}
+@media (max-width:1000px){.avv-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.avv-grid{grid-template-columns:1fr}}
