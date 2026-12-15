@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-14T17:41:00+01:00",
+  "aggiornato": "2026-12-15T10:50:00+01:00",
   "fonte": "Fonti: comunicazione di concessione Lazio Innova (Det. G13392, BURL n. 81 suppl. 1 del 08/10/2026), proposta progettuale, corrispondenza di partenariato.",
   "progetto": {
     "acronimo": "SPACE.AI",
@@ -303,10 +303,10 @@
     {
       "data": "2027-01-16",
       "titolo": "Sottoscrizione Atto di Impegno",
-      "descrizione": "Atto di Impegno ricevuto dal capofila via PEC da Lazio Innova il 02/12/2026 (prot. 0044544). Va firmato digitalmente dal legale rappresentante della mandataria e trasmesso a incentivi@pec.lazioinnova.it entro 45 giorni dalla ricezione, corredato dall'atto notarile di costituzione dell'aggregazione (art. 10 dell'Avviso). Va riportato il CUP F89J26001240004. Fissa l'avvio del cronoprogramma (mese 1). Dopo la ricezione dell'Atto di Impegno si procede con l'emissione della polizza fideiussoria e con la richiesta dell'anticipo (entro il 06/01/2027). Il 09/12/2026 la tutor di Lazio Innova ha confermato che vanno trasmessi, tutti firmati digitalmente: Atto di Impegno in PDF, atto notarile di costituzione dell'aggregazione, allegato sul conto corrente e Allegato 1 – Scheda costi. Dopo la ricezione e le verifiche, su GeCoWEB viene abilitata la funzione per richiedere il primo anticipo.",
+      "descrizione": "Atto di Impegno ricevuto dal capofila via PEC da Lazio Innova il 02/12/2026 (prot. 0044544). Va firmato digitalmente dal legale rappresentante della mandataria e trasmesso a incentivi@pec.lazioinnova.it entro 45 giorni dalla ricezione, corredato dall'atto notarile di costituzione dell'aggregazione (art. 10 dell'Avviso). Va riportato il CUP F89J26001240004. Fissa l'avvio del cronoprogramma (mese 1). Dopo la ricezione dell'Atto di Impegno si procede con l'emissione della polizza fideiussoria e con la richiesta dell'anticipo (entro il 06/01/2027). Il 09/12/2026 la tutor di Lazio Innova ha confermato che vanno trasmessi, tutti firmati digitalmente: Atto di Impegno in PDF, atto notarile di costituzione dell'aggregazione, allegato sul conto corrente e Allegato 1 – Scheda costi. Dopo la ricezione e le verifiche, su GeCoWEB viene abilitata la funzione per richiedere il primo anticipo. Il 15/12/2026 il capofila IPTSAT ha condiviso la PEC di trasmissione a Lazio Innova dell'Atto di Impegno sottoscritto; si attende l'abilitazione su GeCoWEB della richiesta del primo anticipo.",
       "chi": "IPTSAT (mandataria)",
-      "stato": "in_corso",
-      "nota_interna": "Termine calcolato: 45 giorni dal 02/12/2026 = 16/01/2027 (oltre: invito ad adempiere entro ulteriori 10 giorni, poi rinuncia, art. 10 Avviso). Il termine utile per l'anticipo resta il 06/01/2027: conviene trasmettere l'Atto di Impegno prima. Contenuto della PEC (allegati) non leggibile dal connettore: verificare scheda di progetto e modulo conto corrente come per HS."
+      "stato": "completato",
+      "nota_interna": "Termine calcolato: 45 giorni dal 02/12/2026 = 16/01/2027 (oltre: invito ad adempiere entro ulteriori 10 giorni, poi rinuncia, art. 10 Avviso). Il termine utile per l'anticipo resta il 06/01/2027: conviene trasmettere l'Atto di Impegno prima. Contenuto della PEC (allegati) non leggibile dal connettore: verificare scheda di progetto e modulo conto corrente come per HS. 15/12 10:13: Info IPTSAT (Tiziana) ha inoltrato a step@ (cc V. Caroselli) la ricevuta PEC con oggetto «Fw:Trasmissione Atto di Impegno sottoscritto – Domanda prot. n. A0896-2025-095582 – Avviso pubblico STEP Lazio – IPTSAT SRL» (da valerio.caroselli@pec.it a info@iptsat.com, 15/12 10:12). Il messaggio originale (postacert.eml) non è leggibile dal connettore: verificare data di invio, destinatario incentivi@pec.lazioinnova.it e presenza dei quattro allegati (Atto di Impegno, atto notarile ATS, modulo conto corrente, Scheda costi)."
     },
     {
       "data": "2028-10-08",
@@ -615,6 +615,12 @@
       "titolo": "Atto di Impegno: bozza compilata dal capofila",
       "sintesi": "Il capofila IPTSAT ha condiviso la bozza compilata dell'Atto di Impegno (versione 3) relativa alla domanda A0896-2025-095582, in vista della sottoscrizione digitale e della trasmissione a Lazio Innova con la documentazione a corredo.",
       "nota_interna": "Email di T. Di Silvio (IPTSAT) a Claudia del 14/12 alle 17:07, senza testo, allegato «Atto_di_impegno_IPTSAT_SRL_compilato_v3.docx» (non letto: verificare contenuto e coerenza con la Scheda costi prima della firma)."
+    },
+    {
+      "data": "2026-12-15",
+      "titolo": "Atto di Impegno sottoscritto trasmesso a Lazio Innova",
+      "sintesi": "Il capofila IPTSAT ha condiviso con i partner la PEC di trasmissione a Lazio Innova dell'Atto di Impegno sottoscritto relativo alla domanda A0896-2025-095582. Dopo le verifiche di Lazio Innova, su GeCoWEB viene abilitata la richiesta del primo anticipo, da presentare con la polizza fideiussoria entro il 06/01/2027.",
+      "nota_interna": "Email di Info IPTSAT (Tiziana Di Silvio) a step@, cc V. Caroselli, del 15/12 alle 10:13, in riscontro alla richiesta del 09/12 di condividere la PEC. Inoltro di PEC da valerio.caroselli@pec.it a info@iptsat.com (15/12 10:12); allegato postacert.eml non leggibile: verificare destinatario e allegati."
     }
   ],
   "riunioni": [
