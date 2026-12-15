@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-11T15:45:00+01:00",
+  "aggiornato": "2026-12-15T15:45:00+01:00",
   "fonte": "Fonti: comunicazione di concessione Lazio Innova (prot. LISPA 0033570 del 24/09/2026), Det. G12471 del 15/09/2026 (BURL n. 75 del 17/09/2026, Allegati A e B), formulario/proposta progettuale definitiva (18/07/2025), piano costi approvato da GeCoWEB Plus (estrazione 22/10/2026), corrispondenza di partenariato e PEC (luglio 2025 – ottobre 2026).",
   "progetto": {
     "acronimo": "HS – HumanSeal",
@@ -472,7 +472,7 @@
       "livello": "alta",
       "stato": "aperta",
       "interna": true,
-      "nota_interna": "Email di C. Pezzotta a Claudia del 10/11 (12:03): chiede parere su Gasperoni e come impostare la richiesta di variazione; disponibile a sentirsi per telefono. Da verificare anche le ore per persona nella pagina partner. 25/11 17:07: S. Gasperoni (Olympos Hub) scrive a Claudia che venerdì 27/11 incontrerà il consulente del lavoro per valutare un'assunzione dedicata al progetto (persona diversa da T. Hayek) e chiede se parte dei costi possa essere imputata alla voce B.2 (brevetti/licenze, know-how, ricerca contrattuale), eventualmente in combinazione con l'assunzione, e se la voce B.3 possa coprire l'affitto di uno spazio per la validazione in contesti reali. Risposta da dare. 01/12 11:08: S. Gasperoni (Olympos Hub) scrive a Claudia (cc L. Ciampi, C. Pezzotta) che, sentito il consulente del lavoro, la strada dell'assunzione appare difficile anche per la copertura di cassa, e chiede un incontro di confronto, anche da remoto (non disponibile la mattina del 02/12). Data da proporre."
+      "nota_interna": "Email di C. Pezzotta a Claudia del 10/11 (12:03): chiede parere su Gasperoni e come impostare la richiesta di variazione; disponibile a sentirsi per telefono. Da verificare anche le ore per persona nella pagina partner. 25/11 17:07: S. Gasperoni (Olympos Hub) scrive a Claudia che venerdì 27/11 incontrerà il consulente del lavoro per valutare un'assunzione dedicata al progetto (persona diversa da T. Hayek) e chiede se parte dei costi possa essere imputata alla voce B.2 (brevetti/licenze, know-how, ricerca contrattuale), eventualmente in combinazione con l'assunzione, e se la voce B.3 possa coprire l'affitto di uno spazio per la validazione in contesti reali. Risposta da dare. 01/12 11:08: S. Gasperoni (Olympos Hub) scrive a Claudia (cc L. Ciampi, C. Pezzotta) che, sentito il consulente del lavoro, la strada dell'assunzione appare difficile anche per la copertura di cassa, e chiede un incontro di confronto, anche da remoto (non disponibile la mattina del 02/12). Data da proporre. 15/12 14:58: dopo l'incontro in sede NOREMA, S. Gasperoni scrive a Claudia (cc L. Ciampi) un riepilogo da confermare: piano attuale 2.320 ore × 30 €/h = € 69.600 + forfait spese generali € 13.920 = € 83.520 (contributo 55% € 45.936); nuova ipotesi con un'unica assunzione a tempo determinato per 1.720 ore × 30 €/h = € 51.600, forfait invariato € 13.920 (chiede conferma), totale € 65.520, contributo 55% € 36.030 (calcolo del partner; 55% di 65.520 = € 36.036). Da verificare sull'Avviso la base di calcolo del forfait: nel piano attuale € 13.920 corrisponde al 20% di € 69.600, quindi con la riduzione delle ore il forfait potrebbe ridursi in proporzione. Risposta da dare."
     },
     {
       "data": "2026-10-28",
@@ -816,6 +816,13 @@
       "titolo": "Atto di Impegno trasmesso: informata la tutor e richiesta sulla polizza fideiussoria",
       "sintesi": "La tutor di Lazio Innova è stata informata della trasmissione via PEC, da parte del capofila DEV4U, dell'Atto di Impegno e dei documenti allegati. È stata chiesta conferma della possibilità di finalizzare la polizza fideiussoria lunedì 14/12/2026, non essendo possibile completarla entro l'11/12.",
       "nota_interna": "Email di L. Ciampi da step@ a i.spinuso@lazioinnova.it dell'11/12 alle 15:33 (priorità alta), dopo un tentativo telefonico senza risposta. Riscontro della tutor in attesa."
+    },
+    {
+      "data": "2026-12-15",
+      "titolo": "Olympos Hub: riepilogo della rimodulazione delle ore di personale",
+      "sintesi": "Olympos Hub ha trasmesso un riepilogo della propria posizione sul progetto con la riduzione delle ore di personale (da 2.320 a 1.720 ore, per un'unica assunzione a tempo determinato) e del relativo costo, chiedendo conferma del calcolo e del trattamento del forfait per le spese generali.",
+      "interna": true,
+      "nota_interna": "Email di S. Gasperoni a c.abatecola (cc L. Ciampi) del 15/12 alle 14:58, oggetto «Riepilogo». Dettaglio e verifiche nella criticità «Olympos Hub: inquadramento del personale e ore per persona». Eventuale variazione da gestire tramite il capofila con il format di richiesta variazione."
     }
   ],
   "riunioni": [
@@ -841,9 +848,9 @@
     {
       "data": "2026-12-15",
       "titolo": "Incontro NOREMA – Olympos Hub sul personale di progetto (sede NOREMA)",
-      "esito": "In programma martedì 15/12/2026 alle 10:00 presso la sede NOREMA (Via di San Martino ai Monti 34, Roma).",
+      "esito": "Incontro in sede NOREMA martedì 15/12/2026 alle 10:00 sull'impostazione del personale di Olympos Hub per il progetto.",
       "interna": true,
-      "nota_interna": "Concordato via email tra L. Ciampi e S. Gasperoni (01/12, 15:11 proposta 10:00 o 12:00; 15:56 scelta delle 10:00), cc C. Abatecola. Tema: impostazione del personale Olympos Hub (assunzione difficile; ipotesi B.2.2/B.2/B.3). Invito in calendario non ancora risultante."
+      "nota_interna": "Concordato via email tra L. Ciampi e S. Gasperoni (01/12, 15:11 proposta 10:00 o 12:00; 15:56 scelta delle 10:00), cc C. Abatecola. Tema: impostazione del personale Olympos Hub (assunzione difficile; ipotesi B.2.2/B.2/B.3). Invito in calendario non ancora risultante. Esito: nel pomeriggio S. Gasperoni ha inviato il riepilogo della rimodulazione delle ore (vedi Comunicazioni 15/12)."
     }
   ],
   "documenti": [
