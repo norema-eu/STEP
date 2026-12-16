@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-16T10:50:00+01:00",
+  "aggiornato": "2026-12-16T12:45:00+01:00",
   "fonte": "Fonti: comunicazione di concessione Lazio Innova (prot. LISPA 0033570 del 24/09/2026), Det. G12471 del 15/09/2026 (BURL n. 75 del 17/09/2026, Allegati A e B), formulario/proposta progettuale definitiva (18/07/2025), piano costi approvato da GeCoWEB Plus (estrazione 22/10/2026), corrispondenza di partenariato e PEC (luglio 2025 – ottobre 2026).",
   "progetto": {
     "acronimo": "HS – HumanSeal",
@@ -836,6 +836,13 @@
       "titolo": "Richiesta di anticipo: chieste alla tutor indicazioni sul termine del 16/12",
       "sintesi": "Comunicato alla tutor di Lazio Innova che l'emissione della polizza fideiussoria potrebbe non concludersi entro il 16/12/2026; chiesta una possibile proroga, anche di pochi giorni, o l'indicazione di eventuali termini o modalità successive per la richiesta di anticipo.",
       "nota_interna": "Email di L. Ciampi da step@norema.eu a i.spinuso@lazioinnova.it del 15/12 alle 17:06, oggetto «Progetto STEP – HUMAN SEAL – Richiesta indicazioni su scadenza richiesta anticipo (16/12)». Motivo indicato: ritardi amministrativi e tecnici interni a Generali. In attesa di risposta."
+    },
+    {
+      "data": "2026-12-16",
+      "titolo": "DEV4U: trasmesso documento d'identità del legale rappresentante",
+      "sintesi": "Il capofila DEV4U ha trasmesso il documento d'identità aggiornato del legale rappresentante.",
+      "interna": true,
+      "nota_interna": "Email di M. Patitucci (DEV4U) a step@ e L. Ciampi del 16/12 alle 12:14, oggetto «Documento di identità di Dari Berardi», allegato «CI_Dario_Berardi_NEW.pdf» (dato personale: non pubblicare). Finalità non indicata nella mail (presumibilmente pratica polizza Generali)."
     }
   ],
   "riunioni": [
