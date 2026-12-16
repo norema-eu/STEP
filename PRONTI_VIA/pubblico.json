@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T17:41:00+01:00",
+ "aggiornato": "2026-12-16T17:45:00+01:00",
  "fonte": "Fonti: Det. G13392 del 02/10/2026 (BURL n. 81 suppl. 1 del 08/10/2026, Allegati A e B); comunicazione di concessione Lazio Innova (prot. LISPA 0036564 del 14/10/2026); piano costi approvato GeCoWEB Plus (dettaglio del 22/10/2026); formulario presentato (proposta progettuale) e bozza del contratto di aggregazione allegata alla domanda; corrispondenza di partenariato (email Outlook dal 15/07/2025 al 26/10/2026).",
  "progetto": {
   "acronimo": "PRONTI VIA",
@@ -331,6 +331,13 @@
    "descrizione": "Lunedì 30/11/2026 ore 11:00–13:00, sede di RO Technology, Via Benedetto Croce 40, Roma. Data confermata dal capofila il 24/11/2026; invito di calendario inviato dal capofila il 26/11/2026. Agenda trasmessa dal capofila il 27/11/2026 (durata stimata 2 ore).",
    "chi": "Tutti i partner",
    "stato": "da_avviare"
+  },
+  {
+   "data": "2026-12-21",
+   "titolo": "Call di progetto",
+   "chi": "Tutti i partner",
+   "stato": "da_avviare",
+   "descrizione": "Lunedì 21/12/2026 alle 9:30. Data confermata dal capofila il 16/12/2026, con invito di calendario. Tema: analisi dei portali ripristinati dal capofila per il progetto."
   }
  ],
  "criticita": [
@@ -611,13 +618,18 @@
   },
   {
    "data": "2026-12-14",
-   "titolo": "Proposta di call di progetto: 18/12 o 21/12",
-   "sintesi": "Il capofila RO Technology, come concordato nell'ultimo incontro, comunica di aver ripristinato alcuni portali da analizzare per il progetto e propone una call venerdì 18/12/2026 alle 14:00 o lunedì 21/12/2026. Data da confermare in base alle disponibilità dei partner. NOREMA, sentito anche il Prof., ha indicato la disponibilità per lunedì 21/12/2026 alle 9:30, in attesa di conferma."
+   "titolo": "Call di progetto fissata per il 21/12 alle 9:30",
+   "sintesi": "Il capofila RO Technology, come concordato nell'ultimo incontro, comunica di aver ripristinato alcuni portali da analizzare per il progetto e propone una call venerdì 18/12/2026 alle 14:00 o lunedì 21/12/2026. Data da confermare in base alle disponibilità dei partner. NOREMA, sentito anche il Prof., ha indicato la disponibilità per lunedì 21/12/2026 alle 9:30 Il 16/12/2026 il capofila ha confermato la call per lunedì 21/12/2026 alle 9:30."
   },
   {
    "data": "2026-12-14",
    "titolo": "Polizza fideiussoria: bozza trasmessa al capofila",
    "sintesi": "È stata trasmessa al capofila RO Technology la bozza della polizza fideiussoria per la richiesta di anticipo del contributo. La bozza è soggetta all'approvazione del capofila: dopo il benestare la compagnia emetterà i documenti ufficiali da sottoscrivere. Il capofila ha comunicato di essere in attesa dei documenti definitivi per la firma."
+  },
+  {
+   "data": "2026-12-16",
+   "titolo": "Conferma della call del 21/12 alle 9:30",
+   "sintesi": "Il capofila RO Technology conferma la call di progetto per lunedì 21/12/2026 alle 9:30 e invia l'invito di calendario ai partner."
   }
  ],
  "riunioni": [
