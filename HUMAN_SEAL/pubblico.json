@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T08:50:00+01:00",
+ "aggiornato": "2026-12-21T13:45:00+01:00",
  "fonte": "Fonti: comunicazione di concessione Lazio Innova (prot. LISPA 0033570 del 24/09/2026), Det. G12471 del 15/09/2026 (BURL n. 75 del 17/09/2026, Allegati A e B), formulario/proposta progettuale definitiva (18/07/2025), piano costi approvato da GeCoWEB Plus (estrazione 22/10/2026), corrispondenza di partenariato e PEC (luglio 2025 – ottobre 2026).",
  "progetto": {
   "acronimo": "HS – HumanSeal",
@@ -771,6 +771,11 @@
    "data": "2026-12-16",
    "titolo": "Premio della polizza fideiussoria: criteri di ripartizione",
    "sintesi": "Il capofila DEV4U ha versato il premio della polizza fideiussoria (€ 6.303,00) e ha proposto due criteri per ripartirlo tra i partner in proporzione al contributo concesso: includendo Sapienza oppure, come per il costo notarile, tra i soli partner privati. Il criterio è da definire, per procedere in modo uniforme con le richieste di rimborso."
+  },
+  {
+   "data": "2026-12-21",
+   "titolo": "Premio della polizza fideiussoria: criterio di ripartizione definito",
+   "sintesi": "Come previsto dall'art. 11, comma 2, del contratto di aggregazione (ATS), l'Università di Roma «La Sapienza» è esclusa dal pagamento del premio della polizza fideiussoria (€ 6.303,00). Le richieste di rimborso del capofila ai partner sono calcolate pro quota sugli altri soggetti beneficiari, in proporzione al contributo concesso a ciascuno."
   }
  ],
  "riunioni": [
