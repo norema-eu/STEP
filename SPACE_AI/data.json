@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-22T10:45:00+01:00",
+  "aggiornato": "2026-12-22T12:45:00+01:00",
   "fonte": "Fonti: comunicazione di concessione Lazio Innova (Det. G13392, BURL n. 81 suppl. 1 del 08/10/2026), proposta progettuale, corrispondenza di partenariato.",
   "progetto": {
     "acronimo": "SPACE.AI",
@@ -272,11 +272,11 @@
     },
     {
       "titolo": "Richiesta dell'anticipo",
-      "descrizione": "Entro 90 giorni dalla Data di Concessione (08/10/2026): 40% del contributo concesso (€ 181.988,93), con la polizza fideiussoria e l'ATS sottoscritta allegata all'Atto di Impegno (art. 9 dell'Avviso). Il 22/12/2026 su GeCoWEB risulta attiva la fase «Anticipo» per la domanda A0896-2025-095582. L'assistenza GeCoWEB di Lazio Innova ha precisato che la sezione Allegati per il caricamento della polizza e della documentazione dell'anticipo è disponibile aprendo la domanda dalla tabella «DOMANDE» in alto a destra (accesso unico in modifica), e non da «Gestione abilitazioni».",
+      "descrizione": "Entro 90 giorni dalla Data di Concessione (08/10/2026): 40% del contributo concesso (€ 181.988,93), con la polizza fideiussoria e l'ATS sottoscritta allegata all'Atto di Impegno (art. 9 dell'Avviso). Il 22/12/2026 su GeCoWEB risulta attiva la fase «Anticipo» per la domanda A0896-2025-095582. L'assistenza GeCoWEB di Lazio Innova ha precisato che la sezione Allegati per il caricamento della polizza e della documentazione dell'anticipo è disponibile aprendo la domanda dalla tabella «DOMANDE» in alto a destra (accesso unico in modifica), e non da «Gestione abilitazioni». Il 22/12/2026 il capofila IPTSAT ha condiviso con i partner la PEC relativa alla richiesta di erogazione a titolo di anticipo per la domanda A0896-2025-095582.",
       "chi": "IPTSAT (capofila)",
       "stato": "in_corso",
       "data": "2027-01-06",
-      "nota_interna": "22/12 10:35: L. Ciampi (step@) ha segnalato a helpgecoweb@lazioinnova.it l'assenza, nella scheda Allegati, della sezione per gli allegati dell'anticipo (visibili solo «Allegati di progetto» e «Allegati di finalizzazione»), dopo confronto telefonico con il tutor sull'apertura della fase. 22/12 10:38: l'help desk risponde che si stava accedendo dal punto sbagliato del sistema; aprendo la domanda dalla tabella DOMANDE la sezione Allegati è funzionante. Prossimo passo: caricare polizza e documentazione e inviare la richiesta di anticipo."
+      "nota_interna": "22/12 10:35: L. Ciampi (step@) ha segnalato a helpgecoweb@lazioinnova.it l'assenza, nella scheda Allegati, della sezione per gli allegati dell'anticipo (visibili solo «Allegati di progetto» e «Allegati di finalizzazione»), dopo confronto telefonico con il tutor sull'apertura della fase. 22/12 10:38: l'help desk risponde che si stava accedendo dal punto sbagliato del sistema; aprendo la domanda dalla tabella DOMANDE la sezione Allegati è funzionante. Prossimo passo: caricare polizza e documentazione e inviare la richiesta di anticipo. 22/12 12:20: T. Di Silvio (IPTSAT) ha inoltrato («fyi») a progetti@, C. Mirabella e Claudia la ricevuta PEC «Fw: Richiesta di erogazione a titolo di ANTICIPO - A0896-2025-095582 - Avviso Pubblico STEP Lazio» (da valerio.caroselli@pec.it a t.disilvio@iptsat.com, 22/12 12:19). Il messaggio originale (postacert.eml) non è leggibile dal connettore: verificare su GeCoWEB l'invio effettivo della richiesta, la data e gli allegati (polizza, ATS) prima di segnare la scadenza come completata."
     },
     {
       "data": "2027-01-06",
@@ -646,6 +646,12 @@
       "titolo": "GeCoWEB: indicazioni per il caricamento degli allegati dell'anticipo",
       "sintesi": "Con la fase «Anticipo» attiva su GeCoWEB, è stata segnalata all'assistenza di Lazio Innova l'assenza della sezione per gli allegati dell'anticipo. L'assistenza ha indicato di aprire la domanda dalla tabella «DOMANDE» in alto a destra (accesso unico in modifica), da cui la sezione Allegati risulta disponibile per caricare la polizza fideiussoria e la documentazione della richiesta.",
       "nota_interna": "Thread step@ ↔ helpgecoweb@lazioinnova.it del 22/12 (10:35 segnalazione di L. Ciampi con screenshot; 10:38 risposta del Team GeCoWEB)."
+    },
+    {
+      "data": "2026-12-22",
+      "titolo": "Richiesta di erogazione dell'anticipo",
+      "sintesi": "Il capofila IPTSAT ha condiviso con i partner la PEC relativa alla richiesta di erogazione a titolo di anticipo per la domanda A0896-2025-095582 (Avviso STEP Lazio).",
+      "nota_interna": "Email di T. Di Silvio (IPTSAT) del 22/12 alle 12:20 a progetti@, C. Mirabella e Claudia, con inoltro della ricevuta PEC delle 12:19 (allegati daticert.xml e postacert.eml non leggibili). Stato effettivo dell'invio su GeCoWEB da confermare."
     }
   ],
   "riunioni": [
