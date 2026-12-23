@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23T10:55:00+01:00",
+ "aggiornato": "2026-12-23T11:45:00+01:00",
  "fonte": "Fonti: Det. G13392 del 02/10/2026 (BURL n. 81 suppl. 1 del 08/10/2026, Allegati A e B); comunicazione di concessione Lazio Innova (prot. LISPA 0036564 del 14/10/2026); piano costi approvato GeCoWEB Plus (dettaglio del 22/10/2026); formulario presentato (proposta progettuale) e bozza del contratto di aggregazione allegata alla domanda; corrispondenza di partenariato (email Outlook dal 15/07/2025 al 26/10/2026).",
  "progetto": {
   "acronimo": "PRONTI VIA",
@@ -650,6 +650,11 @@
    "data": "2026-12-23",
    "titolo": "Polizza fideiussoria n. 733032033: richiesta di chiarimenti del capofila",
    "sintesi": "Il capofila RO Technology ha chiesto chiarimenti sull'importo del premio della polizza, indicato in un'unica rata, e sulla durata di 36 mesi, a fronte dei 24 mesi di progetto. Per l'Avviso la polizza deve coprire la durata del progetto più 12 mesi."
+  },
+  {
+   "data": "2026-12-23",
+   "titolo": "Polizza fideiussoria n. 733032033: riscontro sulla durata",
+   "sintesi": "Comunicato al capofila RO Technology che, a seguito del confronto con la tutor di Lazio Innova, la polizza è richiesta con durata di 36 mesi: non è stato quindi possibile mantenere l'impostazione iniziale su 24 mesi con eventuale integrazione del premio in caso di proroga."
   }
  ],
  "riunioni": [
