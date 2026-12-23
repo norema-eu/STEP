@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23T12:41:00+01:00",
+ "aggiornato": "2026-12-23T13:41:00+01:00",
  "progetti": [
   {
    "acronimo": "HS – HumanSeal",
@@ -400,10 +400,10 @@
     {
      "data": "2026-11-12",
      "titolo": "Olympos Hub: variazione della sede legale",
-     "descrizione": "Olympos Hub comunica che la propria sede legale (Via Nicolò Tartaglia 11, Roma) cambierà a breve per il trasloco dello studio presso cui è domiciliata; la variazione sarà depositata in Camera di Commercio non prima della prossima settimana. Alla stipula dell'ATS del 23/11/2026 la visura riporterà ancora la sede attuale. Da definire gli effetti su ATS, anagrafica GeCoWEB, Atto di Impegno e polizza fideiussoria e le relative comunicazioni a Lazio Innova tramite il capofila.",
+     "descrizione": "Olympos Hub comunica che la propria sede legale (Via Nicolò Tartaglia 11, Roma) cambierà a breve per il trasloco dello studio presso cui è domiciliata; la variazione sarà depositata in Camera di Commercio non prima della prossima settimana. Alla stipula dell'ATS del 23/11/2026 la visura riporterà ancora la sede attuale. Da definire gli effetti su ATS, anagrafica GeCoWEB, Atto di Impegno e polizza fideiussoria e le relative comunicazioni a Lazio Innova tramite il capofila. Il 23/12/2026, a cambio di sede legale avvenuto, è stata chiesta alla tutor di Lazio Innova l'indicazione dell'iter formale, della documentazione, delle tempistiche e dell'eventuale modulistica per registrare la variazione: in attesa di riscontro.",
      "livello": "media",
      "stato": "aperta",
-     "nota_interna": "Email di C. Pezzotta a Claudia (cc L. Ciampi) del 12/11 alle 17:44. Domande poste: 1) si può firmare l'ATS con la sede da visura alla data della firma; 2) dopo la registrazione basta comunicare la nuova sede o l'ATS va aggiornata, con quali spese; 3) comunicazione a Lazio Innova/aggiornamento GeCoWEB: la fa Olympos o il capofila; 4) effetti su Atto di Impegno e polizza fideiussoria. Nuovo indirizzo e data effettiva non ancora comunicati. Risposta da dare."
+     "nota_interna": "Email di C. Pezzotta a Claudia (cc L. Ciampi) del 12/11 alle 17:44. Domande poste: 1) si può firmare l'ATS con la sede da visura alla data della firma; 2) dopo la registrazione basta comunicare la nuova sede o l'ATS va aggiornata, con quali spese; 3) comunicazione a Lazio Innova/aggiornamento GeCoWEB: la fa Olympos o il capofila; 4) effetti su Atto di Impegno e polizza fideiussoria. Nuovo indirizzo e data effettiva non ancora comunicati. Risposta da dare. 23/12 12:48: L. Ciampi (da step@) ha scritto alla tutor I. Spinuso (oggetto «HUMAN SEAL CUP F89J26001110007 Cambio sede legale Olympos Hub - richiesta informazioni procedurali»), indicando che il cambio è avvenuto dopo la firma dell'ATS e la presentazione della richiesta di anticipo. Nuovo indirizzo non riportato nell'email: da acquisire da Olympos Hub per aggiornare l'anagrafica."
     },
     {
      "data": "2026-11-10",
@@ -474,7 +474,7 @@
      "nota_interna": "20/11 15:21: Microsis avvisata da NOREMA; la delibera va girata allo Studio Floridi appena ricevuta (prima della stipula del 23/11 ore 16:00). 20/11 17:24: R. Antoniucci (Microsis) invia a Claudia il verbale autenticato del CdA (disponibile a un ulteriore CdA lunedì se servisse); 18:08: Claudia lo inoltra allo Studio Floridi."
     }
    ],
-   "aggiornato": "2026-12-21T13:45:00+01:00"
+   "aggiornato": "2026-12-23T13:41:00+01:00"
   },
   {
    "acronimo": "PRONTI VIA",
@@ -812,7 +812,7 @@
      "stato": "risolta"
     }
    ],
-   "aggiornato": "2026-12-23T12:41:00+01:00"
+   "aggiornato": "2026-12-23T13:41:00+01:00"
   },
   {
    "acronimo": "SPACE.AI",
@@ -1231,6 +1231,21 @@
     "Segnalato che l'emissione della polizza fideiussoria potrebbe non concludersi entro il termine per la richiesta di anticipo (16/12/2026).",
     "Chiesta la possibilità di una proroga, anche di pochi giorni, per presentare la richiesta di anticipo.",
     "In alternativa, chiesto se l'Avviso o il regolamento prevedano termini o modalità successive per richiedere l'anticipo."
+   ],
+   "azioni": [
+    "In attesa di riscontro della tutor."
+   ]
+  },
+  {
+   "data": "2026-12-23",
+   "progetti": [
+    "HUMAN_SEAL"
+   ],
+   "canale": "Email",
+   "con": "Lucia Ciampi (NOREMA)",
+   "punti": [
+    "Segnalato il cambio di sede legale del partner Olympos Hub, avvenuto dopo la sottoscrizione dell'ATS e la presentazione della richiesta di anticipo.",
+    "Chiesti l'iter formale e la documentazione richiesta per registrare la variazione, con eventuali tempistiche e modulistica specifica."
    ],
    "azioni": [
     "In attesa di riscontro della tutor."

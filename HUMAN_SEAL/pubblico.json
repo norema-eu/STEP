@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T13:45:00+01:00",
+ "aggiornato": "2026-12-23T13:41:00+01:00",
  "fonte": "Fonti: comunicazione di concessione Lazio Innova (prot. LISPA 0033570 del 24/09/2026), Det. G12471 del 15/09/2026 (BURL n. 75 del 17/09/2026, Allegati A e B), formulario/proposta progettuale definitiva (18/07/2025), piano costi approvato da GeCoWEB Plus (estrazione 22/10/2026), corrispondenza di partenariato e PEC (luglio 2025 – ottobre 2026).",
  "progetto": {
   "acronimo": "HS – HumanSeal",
@@ -440,7 +440,7 @@
   {
    "data": "2026-11-12",
    "titolo": "Olympos Hub: variazione della sede legale",
-   "descrizione": "Olympos Hub comunica che la propria sede legale (Via Nicolò Tartaglia 11, Roma) cambierà a breve per il trasloco dello studio presso cui è domiciliata; la variazione sarà depositata in Camera di Commercio non prima della prossima settimana. Alla stipula dell'ATS del 23/11/2026 la visura riporterà ancora la sede attuale. Da definire gli effetti su ATS, anagrafica GeCoWEB, Atto di Impegno e polizza fideiussoria e le relative comunicazioni a Lazio Innova tramite il capofila.",
+   "descrizione": "Olympos Hub comunica che la propria sede legale (Via Nicolò Tartaglia 11, Roma) cambierà a breve per il trasloco dello studio presso cui è domiciliata; la variazione sarà depositata in Camera di Commercio non prima della prossima settimana. Alla stipula dell'ATS del 23/11/2026 la visura riporterà ancora la sede attuale. Da definire gli effetti su ATS, anagrafica GeCoWEB, Atto di Impegno e polizza fideiussoria e le relative comunicazioni a Lazio Innova tramite il capofila. Il 23/12/2026, a cambio di sede legale avvenuto, è stata chiesta alla tutor di Lazio Innova l'indicazione dell'iter formale, della documentazione, delle tempistiche e dell'eventuale modulistica per registrare la variazione: in attesa di riscontro.",
    "livello": "media",
    "stato": "aperta"
   },
@@ -776,6 +776,11 @@
    "data": "2026-12-21",
    "titolo": "Premio della polizza fideiussoria: criterio di ripartizione definito",
    "sintesi": "Come previsto dall'art. 11, comma 2, del contratto di aggregazione (ATS), l'Università di Roma «La Sapienza» è esclusa dal pagamento del premio della polizza fideiussoria (€ 6.303,00). Le richieste di rimborso del capofila ai partner sono calcolate pro quota sugli altri soggetti beneficiari, in proporzione al contributo concesso a ciascuno."
+  },
+  {
+   "data": "2026-12-23",
+   "titolo": "Variazione della sede legale di Olympos Hub: richiesta di indicazioni alla tutor",
+   "sintesi": "Chieste alla tutor di Lazio Innova le indicazioni sull'iter formale, la documentazione, le tempistiche e l'eventuale modulistica per registrare il cambio di sede legale di Olympos Hub, intervenuto dopo la firma dell'ATS e la richiesta di anticipo."
   }
  ],
  "riunioni": [

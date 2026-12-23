@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-21T13:45:00+01:00",
+  "aggiornato": "2026-12-23T13:41:00+01:00",
   "fonte": "Fonti: comunicazione di concessione Lazio Innova (prot. LISPA 0033570 del 24/09/2026), Det. G12471 del 15/09/2026 (BURL n. 75 del 17/09/2026, Allegati A e B), formulario/proposta progettuale definitiva (18/07/2025), piano costi approvato da GeCoWEB Plus (estrazione 22/10/2026), corrispondenza di partenariato e PEC (luglio 2025 – ottobre 2026).",
   "progetto": {
     "acronimo": "HS – HumanSeal",
@@ -447,10 +447,10 @@
     {
       "data": "2026-11-12",
       "titolo": "Olympos Hub: variazione della sede legale",
-      "descrizione": "Olympos Hub comunica che la propria sede legale (Via Nicolò Tartaglia 11, Roma) cambierà a breve per il trasloco dello studio presso cui è domiciliata; la variazione sarà depositata in Camera di Commercio non prima della prossima settimana. Alla stipula dell'ATS del 23/11/2026 la visura riporterà ancora la sede attuale. Da definire gli effetti su ATS, anagrafica GeCoWEB, Atto di Impegno e polizza fideiussoria e le relative comunicazioni a Lazio Innova tramite il capofila.",
+      "descrizione": "Olympos Hub comunica che la propria sede legale (Via Nicolò Tartaglia 11, Roma) cambierà a breve per il trasloco dello studio presso cui è domiciliata; la variazione sarà depositata in Camera di Commercio non prima della prossima settimana. Alla stipula dell'ATS del 23/11/2026 la visura riporterà ancora la sede attuale. Da definire gli effetti su ATS, anagrafica GeCoWEB, Atto di Impegno e polizza fideiussoria e le relative comunicazioni a Lazio Innova tramite il capofila. Il 23/12/2026, a cambio di sede legale avvenuto, è stata chiesta alla tutor di Lazio Innova l'indicazione dell'iter formale, della documentazione, delle tempistiche e dell'eventuale modulistica per registrare la variazione: in attesa di riscontro.",
       "livello": "media",
       "stato": "aperta",
-      "nota_interna": "Email di C. Pezzotta a Claudia (cc L. Ciampi) del 12/11 alle 17:44. Domande poste: 1) si può firmare l'ATS con la sede da visura alla data della firma; 2) dopo la registrazione basta comunicare la nuova sede o l'ATS va aggiornata, con quali spese; 3) comunicazione a Lazio Innova/aggiornamento GeCoWEB: la fa Olympos o il capofila; 4) effetti su Atto di Impegno e polizza fideiussoria. Nuovo indirizzo e data effettiva non ancora comunicati. Risposta da dare."
+      "nota_interna": "Email di C. Pezzotta a Claudia (cc L. Ciampi) del 12/11 alle 17:44. Domande poste: 1) si può firmare l'ATS con la sede da visura alla data della firma; 2) dopo la registrazione basta comunicare la nuova sede o l'ATS va aggiornata, con quali spese; 3) comunicazione a Lazio Innova/aggiornamento GeCoWEB: la fa Olympos o il capofila; 4) effetti su Atto di Impegno e polizza fideiussoria. Nuovo indirizzo e data effettiva non ancora comunicati. Risposta da dare. 23/12 12:48: L. Ciampi (da step@) ha scritto alla tutor I. Spinuso (oggetto «HUMAN SEAL CUP F89J26001110007 Cambio sede legale Olympos Hub - richiesta informazioni procedurali»), indicando che il cambio è avvenuto dopo la firma dell'ATS e la presentazione della richiesta di anticipo. Nuovo indirizzo non riportato nell'email: da acquisire da Olympos Hub per aggiornare l'anagrafica."
     },
     {
       "data": "2026-11-10",
@@ -886,6 +886,12 @@
       "titolo": "Premio della polizza fideiussoria: criterio di ripartizione definito",
       "sintesi": "Come previsto dall'art. 11, comma 2, del contratto di aggregazione (ATS), l'Università di Roma «La Sapienza» è esclusa dal pagamento del premio della polizza fideiussoria (€ 6.303,00). Le richieste di rimborso del capofila ai partner sono calcolate pro quota sugli altri soggetti beneficiari, in proporzione al contributo concesso a ciascuno.",
       "nota_interna": "Risposta di step@ (L. Ciampi) a M. Patitucci del 21/12 alle 12:39. Corrisponde all'ipotesi 2 di DEV4U (ripartizione su € 242.154,00): quota NOREMA € 1.293,59; DEV4U 1.484,27; Main Project 1.113,20; Olympos Hub 1.195,66; Microsis 1.216,28. Attendere la richiesta di rimborso di DEV4U."
+    },
+    {
+      "data": "2026-12-23",
+      "titolo": "Variazione della sede legale di Olympos Hub: richiesta di indicazioni alla tutor",
+      "sintesi": "Chieste alla tutor di Lazio Innova le indicazioni sull'iter formale, la documentazione, le tempistiche e l'eventuale modulistica per registrare il cambio di sede legale di Olympos Hub, intervenuto dopo la firma dell'ATS e la richiesta di anticipo.",
+      "nota_interna": "Email da step@ (L. Ciampi) a i.spinuso@lazioinnova.it del 23/12 alle 12:48. In attesa di riscontro."
     }
   ],
   "riunioni": [
